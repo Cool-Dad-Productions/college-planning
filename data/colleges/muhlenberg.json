@@ -1,0 +1,139 @@
+{
+  "$schema": "../schema/college.schema.json",
+  "id": "muhlenberg",
+  "name": "Muhlenberg College",
+  "shortName": "Muhlenberg",
+  "tier": "target",
+  "location": { "city": "Allentown", "state": "PA" },
+  "type": "private",
+  "website": "https://www.muhlenberg.edu/admissions-aid/application-instructions-for-first-year-students/",
+  "profile": {
+    "admitRate": 0.64,
+    "dataYear": "2023-2024 Common Data Set (fall 2023 entering class)",
+    "gpaMid50": null,
+    "avgGpa": 3.55,
+    "satMid50": [1230, 1390],
+    "actMid50": [28, 31],
+    "top10Pct": 0.38,
+    "note": "2,783 admitted out of 4,348 applicants. This is the newest Common Data Set Muhlenberg has posted. These numbers describe students who enrolled (427 students). Only 33% sent SAT scores and 11% sent ACT scores. Top-10% share is from the 34% who reported a class rank.",
+    "source": "https://drive.google.com/file/d/1C0YJydFkxOc1N9MyhSoI30r4617dUNxA/view",
+    "checked": "2026-12-20"
+  },
+  "coursework": [
+    {
+      "key": "english",
+      "requiredYears": 4,
+      "recommendedYears": null,
+      "source": "https://www.muhlenberg.edu/admissions-aid/application-instructions-for-first-year-students/",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "math",
+      "requiredYears": 3,
+      "recommendedYears": 4,
+      "note": "No specific math classes are named. The 4-year recommendation is from the Common Data Set. Psychology majors need Statistics or Calculus I in college, so a 4th year of math helps.",
+      "source": "https://www.muhlenberg.edu/admissions-aid/application-instructions-for-first-year-students/",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "science",
+      "requiredYears": 2,
+      "recommendedYears": 3,
+      "labYears": 2,
+      "note": "The admissions page says 2 years, preferably 3. The Common Data Set says the 2 must be lab sciences, and recommends 3 labs.",
+      "source": "https://www.muhlenberg.edu/admissions-aid/application-instructions-for-first-year-students/",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "social-studies",
+      "requiredYears": 2,
+      "recommendedYears": null,
+      "note": "The admissions page asks for 2 years of history. The Common Data Set also recommends 2 years of other social studies.",
+      "source": "https://www.muhlenberg.edu/admissions-aid/application-instructions-for-first-year-students/",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "world-language",
+      "requiredYears": 2,
+      "recommendedYears": 4,
+      "sameLanguage": true,
+      "note": "2 years of one language are required. The 4-year recommendation is from the Common Data Set.",
+      "source": "https://www.muhlenberg.edu/admissions-aid/application-instructions-for-first-year-students/",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "academic-electives",
+      "requiredYears": 1,
+      "recommendedYears": null,
+      "note": "The admissions page asks for at least 16 college-prep units in all, including \"major academic electives\", but gives no number. The Common Data Set lists 1 elective unit.",
+      "source": "https://drive.google.com/file/d/1C0YJydFkxOc1N9MyhSoI30r4617dUNxA/view",
+      "checked": "2026-12-20"
+    }
+  ],
+  "testing": {
+    "policy": "optional",
+    "note": "Test-optional since 1996, for admission and merit scholarships. You choose on the Common App whether to send scores. Self-reported scores are fine until you enroll. Scores are only required for two health-partnership programs (dental and optometry).",
+    "source": "https://www.muhlenberg.edu/admissions-aid/application-instructions-for-first-year-students/",
+    "checked": "2026-12-20"
+  },
+  "application": {
+    "platforms": ["Common App"],
+    "supplementalEssays": 0,
+    "teacherRecs": 1,
+    "counselorRec": true,
+    "interview": "optional",
+    "demonstratedInterest": "considered",
+    "note": "Two letters: one from your counselor and one from a core academic teacher. No extra Muhlenberg essay is listed. An admissions interview is optional (virtual or on campus) and can help with merit scholarships. The Common Data Set rates the interview \"important\", so it is worth doing. Character, grades and course rigor are \"very important\". Interest in Muhlenberg is \"considered\". No application fee.",
+    "source": "https://www.muhlenberg.edu/admissions-aid/application-instructions-for-first-year-students/",
+    "checked": "2026-12-20"
+  },
+  "majors": {
+    "drama": {
+      "program": "Theatre",
+      "school": "Department of Theatre & Dance",
+      "degree": "BA",
+      "audition": "optional",
+      "prescreen": false,
+      "portfolio": "optional",
+      "admission": "declare-later",
+      "differsFromGeneral": false,
+      "recommendedCourses": [
+        { "subject": "arts", "course": "Theatre (every year if you can)" },
+        { "subject": "arts", "course": "Dance and voice/choir (for musical theatre)" },
+        { "subject": "english", "course": "Honors/AP English (reading plays)" }
+      ],
+      "note": "No audition is needed to get in or to major in theatre. Any admitted student can declare it. The audition is only for an optional Theatre & Dance talent scholarship ($1,000-$2,000 a year, renewable). Actors do two short contrasting monologues, or one monologue and 32 bars of a song. Directors, designers and stage managers can send a résumé or portfolio. Do it at a Spotlight Day on campus or by video. Muhlenberg says a strong audition can also help your admission. There is no separate musical theatre major; take dance and singing classes alongside theatre.",
+      "source": "https://www.muhlenberg.edu/admissions-aid/scholarships-and-financial-aid/scholarships-and-grants/talent-scholarships/theatre-and-dance-talent-scholarship-auditions/",
+      "checked": "2026-12-20"
+    },
+    "psychology": {
+      "program": "Psychology",
+      "school": "Department of Psychology",
+      "degree": "BA",
+      "audition": "none",
+      "prescreen": false,
+      "portfolio": "none",
+      "admission": "declare-later",
+      "differsFromGeneral": false,
+      "recommendedCourses": [
+        { "subject": "math", "course": "AP Statistics or Calculus" },
+        { "subject": "science", "course": "Biology (Honors/AP if you can)" },
+        { "subject": "social-studies", "course": "AP Psychology" }
+      ],
+      "note": "No extra admission step. Only a BA is offered (no BS). Majors take Psychological Statistics, Research Methods and an advanced research class, plus a college Statistics or Calculus I class. You need a 2.0 GPA in the required psychology classes to stay in the major.",
+      "source": "https://catalog.muhlenberg.edu/preview_program.php?catoid=14&poid=2010",
+      "checked": "2026-12-20"
+    }
+  },
+  "deadlines": {
+    "items": [
+      { "round": "ED", "typical": "Nov 16", "note": "Binding. Decision by Dec 1. EA and RD applicants can switch to ED later by sending the ED agreement." },
+      { "round": "EA", "typical": "Jan 11", "note": "Non-binding. Decisions roll out from mid-December. Applying by Jan 11 also gets a $2,000 early application grant." },
+      { "round": "RD", "typical": "Feb 1", "note": "Decisions roll out from mid-January." },
+      { "round": "Audition", "typical": "Mar 1", "lens": "drama", "note": "Optional talent-scholarship audition or portfolio. Send it by your application deadline so the award shows up in your first aid offer. Mar 1 is the final cutoff." }
+    ],
+    "note": "Dates are for fall 2027 entry from the admissions page. The Common App listing and older Common Data Sets show an earlier EA date (Dec 1), so check each year.",
+    "source": "https://www.muhlenberg.edu/admissions-aid/application-instructions-for-first-year-students/",
+    "checked": "2026-12-20"
+  }
+}

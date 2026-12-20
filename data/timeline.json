@@ -1,0 +1,20 @@
+{
+  "$comment": "General 9th–12th grade milestones. Lens milestones live in majors.json; application deadlines come from the college files.",
+  "items": [
+    { "grade": 9, "term": "fall", "text": "Pick the most challenging core classes you can handle: English, math, science, social studies, and a world language." },
+    { "grade": 9, "term": "year", "text": "Start a simple running list of activities, roles, awards and volunteer hours. It makes applications much easier later." },
+    { "grade": 9, "term": "spring", "text": "Plan 10th-grade courses with this site's “keep all doors open” column in mind." },
+    { "grade": 10, "term": "fall", "text": "Take the PSAT for practice." },
+    { "grade": 10, "term": "year", "text": "Keep going in the same world language so you can reach at least year 3 (year 4 is better for selective colleges)." },
+    { "grade": 10, "term": "spring", "text": "Choose 11th-grade courses: this is the year colleges look at hardest. Add honors/AP where it makes sense." },
+    { "grade": 10, "term": "summer", "text": "Visit a college or two nearby (UMD, Towson, Goucher) just to get a feel for big vs. small." },
+    { "grade": 11, "term": "fall", "text": "Take the PSAT/NMSQT (it counts for National Merit in 11th grade)." },
+    { "grade": 11, "term": "winter", "text": "Take a first SAT or ACT. Leave time for a second try in spring or early 12th grade." },
+    { "grade": 11, "term": "spring", "text": "Ask two teachers (ideally one English/social studies and one math/science) for recommendations before summer." },
+    { "grade": 11, "term": "spring", "text": "Revisit safety/target/stretch tiers with your real GPA and scores. Build a balanced list." },
+    { "grade": 11, "term": "summer", "text": "Draft the Common App personal essay. Visit colleges where demonstrated interest counts." },
+    { "grade": 12, "term": "fall", "text": "Finish applications. Early deadlines are usually Nov 1 or Nov 15; regular decision is usually Jan 1–Feb 1." },
+    { "grade": 12, "term": "fall", "text": "Send test scores (if they help) and make sure your counselor sends your transcript." },
+    { "grade": 12, "term": "spring", "text": "Compare offers and decide by May 1. Keep grades up: admissions can be withdrawn." }
+  ]
+}

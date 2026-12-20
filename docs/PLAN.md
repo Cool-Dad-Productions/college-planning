@@ -241,38 +241,39 @@ The site and repo are public, so:
 ## 11. Milestones and task checklist
 
 ### M0: Setup
-- [ ] Make `colestrode/college-planning` public, and enable Pages with the "GitHub Actions" source
+- [x] Make `colestrode/college-planning` public *(already public on 2026-12-20)*
+- [ ] Enable Pages with the "GitHub Actions" source
 - [ ] **You:** add a DNS `CNAME` record `college` → `colestrode.github.io` at the `cooldad.computer` DNS provider
 - [ ] Set the custom domain in Pages, add `public/CNAME`, enforce HTTPS, and verify the domain in GitHub settings (recommended, to prevent takeover)
-- [ ] Scaffold Vite + TypeScript + Lit + `@material/web`, plus ESLint and Prettier
-- [ ] Generate the M3 theme (teal/purple seed) and wire up light and dark modes
-- [ ] CI workflow: validate → typecheck → test → build → deploy
+- [x] Scaffold Vite + TypeScript + Lit + `@material/web`, plus ESLint and Prettier
+- [x] Generate the M3 theme (teal/purple seed) and wire up light and dark modes
+- [x] CI workflow: validate → typecheck → test → build → deploy
 - [ ] Deploy a "hello world" page to `college.cooldad.computer` to confirm the pipeline works end to end
 
 ### M1: Data
-- [ ] `requirement-keys.json`, `majors.json` (drama, psychology), `college.schema.json`, and `_template.json`
-- [ ] Research and write all 6 college files, including the drama and psychology blocks
-- [ ] Maryland graduation requirements baseline
-- [ ] District course catalog → `catalog.json`, labeled "Her high school"
-- [ ] Re-check every tier label against current admit rates
+- [x] `requirement-keys.json`, `majors.json` (drama, psychology), `college.schema.json`, and `_template.json`
+- [x] Research and write all 6 college files, including the drama and psychology blocks
+- [x] Maryland graduation requirements baseline
+- [x] District course catalog → `catalog.json`, labeled "Her high school"
+- [x] Re-check every tier label against current admit rates
 
 ### M2: UI
-- [ ] App shell with the M3 top app bar and navigation (Requirements, Timeline, About)
-- [ ] College selector chips grouped by tier, with the selection stored in the URL
-- [ ] Requirements matrix with collapsible category groups
-- [ ] "Keep all doors open" merge logic, including lens-aware course recommendations, with unit tests
-- [ ] Major lens segmented button (General, Drama, Psychology), with its state stored in the URL
-- [ ] Catalog course-sequence suggestions under each subject row
-- [ ] College detail page with sources and last-checked dates
-- [ ] 9th–12th grade timeline
-- [ ] Phone card layout and print stylesheet
-- [ ] Data-freshness flags
+- [x] App shell with the M3 top app bar and navigation (Requirements, Timeline, About)
+- [x] College selector chips grouped by tier, with the selection stored in the URL
+- [x] Requirements matrix with collapsible category groups
+- [x] "Keep all doors open" merge logic, including lens-aware course recommendations, with unit tests
+- [x] Major lens segmented button (General, Drama, Psychology), with its state stored in the URL
+- [x] Catalog course-sequence suggestions under each subject row
+- [x] College detail page with sources and last-checked dates
+- [x] 9th–12th grade timeline
+- [x] Phone card layout and print stylesheet
+- [x] Data-freshness flags
 
 ### M3: QA and launch
-- [ ] Playwright smoke test
-- [ ] Accessibility pass (keyboard, screen-reader labels, M3 contrast)
-- [ ] README and `docs/ADDING_A_COLLEGE.md`
-- [ ] Yearly refresh reminder workflow
+- [x] Playwright smoke test
+- [ ] Accessibility pass (keyboard, screen-reader labels, M3 contrast) *(basics built in: skip link, labelled controls and links, focus rings, M3 contrast pairs; a full screen-reader pass is still to do)*
+- [x] README and `docs/ADDING_A_COLLEGE.md`
+- [x] Yearly refresh reminder workflow
 - [ ] Walkthrough with parent and student, then collect feedback
 
 ### Phase 2: Course planner
@@ -324,5 +325,13 @@ The site and repo are public, so:
 |---|---|
 | 2026-12-20 | Draft written. |
 | 2026-12-20 | **Approved.** Added the Psychology lens, deferred cost, set the title and domain, and set the high school to be labeled generically. |
+| 2026-12-20 | **v1 built** (branch `feat/v1`). Notes from the build and the M1 research: |
+| 2026-12-20 | **Goucher has no theatre major.** It was cut; only a Theatre minor remains (Dance is still a major). The Drama lens for Goucher shows Integrative Arts Studies with a theatre focus plus the Theatre minor. Goucher stays in the list as a safety, but it is weak for Drama. Consider an alternate (§3). |
+| 2026-12-20 | Muhlenberg Psychology is **BA only** (the plan said BA/BS). No audition to enter or declare Theatre is confirmed; an optional talent-scholarship audition exists. Its newest posted Common Data Set is 2023-24. |
+| 2026-12-20 | Northwestern Theatre is a **BA or BS** in the School of Communication (the plan said BS). The arts supplement is optional and only matters for the Music Theatre Certificate. Northwestern no longer requires the Common App personal essay. |
+| 2026-12-20 | UMD Psychology is a **Limited Enrollment Program** (confirmed). UMD and NYU are test-optional only through fall 2027 / 2027-28 entry, so testing must be re-checked before she applies. UMD's "target" tier is generous: 76% of admits were in the top 10%. |
+| 2026-12-20 | **Maryland math is changing.** State policy replaces Algebra I → Geometry → Algebra II with Integrated Algebra 1 and 2 plus pathway courses; districts may start in 2027-28 and must by 2028-29. COMAR has not been rewritten yet. Her district's 2027-28 catalog still lists the old sequence. Re-check in the 2027 refresh. |
+| 2026-12-20 | M3 theme generated with `@material/material-color-utilities` (the library behind Material Theme Builder): primary seed `#00838F` (teal), tertiary `#7E57C2` (purple). `scripts/generate-theme.ts` regenerates it. |
+| 2026-12-20 | `@material/web` has no stable segmented button, top app bar or data table, so these are small custom Lit components on M3 tokens. Added `npm run privacy`, a CI check that fails if her school or district name appears anywhere in the repo (it matches hashed terms, so the names never appear in the repo). |
 
 **Approved by:** Cole **Date:** 2026-12-20

@@ -1,0 +1,133 @@
+{
+  "$schema": "../schema/college.schema.json",
+  "id": "umd",
+  "name": "University of Maryland, College Park",
+  "shortName": "UMD",
+  "tier": "target",
+  "location": { "city": "College Park", "state": "MD" },
+  "type": "public",
+  "website": "https://admissions.umd.edu/",
+  "note": "Maryland's flagship. In-state applicants were admitted at about 44% (fall 2025), close to the overall rate. Admitted students have very high grades, so treat it as a target only with a strong, rigorous transcript.",
+  "profile": {
+    "admitRate": 0.45,
+    "dataYear": "2025-2026 Common Data Set (fall 2025 entering class)",
+    "gpaMid50": null,
+    "avgGpa": 4.41,
+    "satMid50": [1410, 1520],
+    "actMid50": [32, 35],
+    "top10Pct": 0.76,
+    "note": "30,218 admitted out of 67,101 applicants. In-state: 8,075 of 18,487 (about 44%). The average GPA is weighted (honors/AP count extra); 89% of enrolled students had a 4.0 or higher. Test ranges are only for the 44% of students who sent scores. Top-10% share is for the 25% whose schools report class rank.",
+    "source": "https://irpa.umd.edu/InstitutionalData/CommonDataSet/CDS_2025-2026.xlsx",
+    "checked": "2026-12-20"
+  },
+  "coursework": [
+    {
+      "key": "english",
+      "requiredYears": 4,
+      "recommendedYears": null,
+      "source": "https://admissions.umd.edu/apply/freshman-applicants",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "math",
+      "requiredYears": 4,
+      "recommendedYears": null,
+      "courses": ["Algebra I", "Geometry", "Algebra II"],
+      "note": "Math all 4 years. If you finish Algebra II before senior year, your 4th year must use real algebra, like Precalculus, Calculus or Statistics.",
+      "source": "https://admissions.umd.edu/apply/freshman-applicants",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "science",
+      "requiredYears": 3,
+      "recommendedYears": null,
+      "labYears": 2,
+      "note": "The 3 years must cover at least 2 different sciences (for example, biology and chemistry).",
+      "source": "https://admissions.umd.edu/apply/freshman-applicants",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "social-studies",
+      "requiredYears": 3,
+      "recommendedYears": null,
+      "note": "History or social science.",
+      "source": "https://admissions.umd.edu/apply/freshman-applicants",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "world-language",
+      "requiredYears": 2,
+      "recommendedYears": null,
+      "note": "UMD does not say the 2 years must be the same language, but most colleges expect it.",
+      "source": "https://admissions.umd.edu/apply/freshman-applicants",
+      "checked": "2026-12-20"
+    }
+  ],
+  "testing": {
+    "policy": "optional",
+    "apIbNote": "AP/IB scores are not part of the application. Send them after you are admitted to get college credit.",
+    "note": "Test-optional through the fall 2027 entry cycle. UMD has not decided on later years yet, so check again before senior year. Scores also count for honors programs and for majors with an extra review (like Psychology), but are optional there too. UMD superscores.",
+    "source": "https://admissions.umd.edu/apply/freshman-application-faqs",
+    "checked": "2026-12-20"
+  },
+  "application": {
+    "platforms": ["Common App", "ApplyWeb"],
+    "supplementalEssays": 0,
+    "teacherRecs": 1,
+    "counselorRec": true,
+    "interview": "none",
+    "demonstratedInterest": "not-considered",
+    "note": "One essay (up to 650 words) from UMD's prompt list. No extra short answers are listed. Two recommendations: your school counselor and one teacher. Interviews and demonstrated interest are \"not considered\" (Common Data Set C7).",
+    "source": "https://admissions.umd.edu/apply/freshman-applicants",
+    "checked": "2026-12-20"
+  },
+  "majors": {
+    "drama": {
+      "program": "Theatre",
+      "school": "School of Theatre, Dance, and Performance Studies (College of Arts and Humanities)",
+      "degree": "BA",
+      "audition": "none",
+      "prescreen": false,
+      "portfolio": "none",
+      "admission": "direct",
+      "differsFromGeneral": false,
+      "recommendedCourses": [
+        { "subject": "arts", "course": "Theatre (every year if you can)" },
+        { "subject": "english", "course": "Honors/AP English" }
+      ],
+      "note": "UMD has only a BA in Theatre, and it is not a limited-enrollment major. You don't need an audition, portfolio or interview. Just pick Theatre on the application. Optional: the CAPA scholarship audition in December can win in-state-tuition-level money. Best chances need a 3.5+ GPA and an application by Nov 1.",
+      "source": "https://tdps.umd.edu/programs/ba-theatre",
+      "checked": "2026-12-20"
+    },
+    "psychology": {
+      "program": "Psychology",
+      "school": "Department of Psychology (College of Behavioral and Social Sciences)",
+      "degree": "BA/BS",
+      "audition": "none",
+      "prescreen": false,
+      "portfolio": "none",
+      "admission": "limited-enrollment",
+      "differsFromGeneral": true,
+      "recommendedCourses": [
+        { "subject": "math", "course": "Precalculus (be ready for Calculus I in college)" },
+        { "subject": "math", "course": "AP Statistics" },
+        { "subject": "science", "course": "Biology (Honors/AP if you can)" },
+        { "subject": "social-studies", "course": "AP Psychology" }
+      ],
+      "note": "Psychology is a Limited Enrollment Program (LEP). You use the same application, but choosing Psychology adds a second review for the major. Most applicants get the major, but some are placed as undecided instead. Freshmen admitted to the major must pass gateway courses (Intro Psych with a B- or better, Calculus I, college Biology) by 45 credits to stay in. If you get AP credit for Intro Psych, you take Social Psychology instead.",
+      "source": "https://lep.umd.edu/psychology.html",
+      "checked": "2026-12-20"
+    }
+  },
+  "deadlines": {
+    "items": [
+      { "round": "EA", "typical": "Nov 1", "note": "Non-binding. Best chance for admission, merit scholarships and honors programs. Decision by Feb 1." },
+      { "round": "RD", "typical": "Jan 20", "note": "Decision by Apr 1." },
+      { "round": "Scholarship application", "typical": "Mid-Dec", "lens": "drama", "note": "Theatre CAPA scholarship packet (résumé, headshot, short essay). Optional. Dec 11 for fall 2027." },
+      { "round": "Audition", "typical": "Mid-Dec", "lens": "drama", "note": "CAPA scholarship audition only. Not needed to major in Theatre. One date: Dec 18 for fall 2027." }
+    ],
+    "note": "Dates shift a little each year. Theatre scholarship dates are from the theatre school's CAPA page.",
+    "source": "https://admissions.umd.edu/apply/application-deadlines",
+    "checked": "2026-12-20"
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "$schema": "../schema/catalog.schema.json",
+  "label": "Her high school",
+  "checked": "2026-12-20",
+  "note": "Course names, levels and sequences come from the district's approved high-school course catalog for 2027-28, the year she starts 9th grade. Not every course runs at every school; offerings depend on enrollment and staffing. The district's top non-AP level is now labeled 'Advanced' (formerly G/T) and is recorded here as 'gt'. Advanced and AP courses add 1.0 to weighted GPA and honors adds 0.5. Students may take any level as long as they meet the prerequisites. The district requires the state's 22 credits with some local specifics: Biology is the required life science, health is split into Health I (grade 9) and Health II (grade 11 or 12), a career-preparation requirement (four-year plan, mock job interview, résumé), and 75 service-learning hours, mostly earned through middle-school projects. The catalog lists no separate financial-literacy graduation requirement, but the district may add graduation requirements beyond the state's, so check each year's catalog. High-school courses taken in middle school (for example Algebra I, Geometry Advanced, Spanish I and II) earn high-school credit but do not count in the high-school GPA. The state's new Integrated Algebra 1 and 2 math sequence does not appear in this catalog yet.",
+  "subjects": {
+    "english": {
+      "note": "One credit each of English 9, 10, 11 and 12 is required. The state English 10 assessment is given in English 10. A combined English/social studies 'Humanities' program (Advanced in grades 9-10, AP in 11-12) is offered by teacher recommendation.",
+      "sequences": [
+        {
+          "name": "Typical",
+          "steps": ["English 9", "English 10", "English 11", "English 12"],
+          "note": "Each year is also offered at the honors level."
+        },
+        {
+          "name": "Advanced and AP",
+          "steps": ["English 9 Advanced (G/T)", "English 10 Advanced (G/T)", "AP English Language and Composition", "AP English Literature and Composition"]
+        },
+        {
+          "name": "Humanities",
+          "steps": ["Humanities I Advanced", "Humanities II Advanced", "Humanities III AP (AP English Language)", "Humanities IV AP (AP English Literature)"],
+          "note": "Paired with the matching social-studies Humanities course each year, so it covers English and social studies together."
+        }
+      ],
+      "courses": [
+        { "name": "English 9", "levels": ["standard", "honors", "gt"], "grades": [9] },
+        { "name": "English 10", "levels": ["standard", "honors", "gt"], "grades": [10] },
+        { "name": "English 11", "levels": ["standard", "honors", "ap"], "grades": [11], "note": "AP level is AP English Language and Composition." },
+        { "name": "English 12", "levels": ["standard", "honors", "ap"], "grades": [12], "note": "AP level is AP English Literature and Composition." },
+        { "name": "Humanities I-IV", "levels": ["gt", "ap"], "grades": [9, 10, 11, 12], "note": "Combined English and social studies program. Needs a teacher recommendation." },
+        { "name": "Speech Communication I and II", "levels": ["standard"], "grades": [10, 11, 12], "note": "Public speaking elective. Useful practice for auditions and interviews." },
+        { "name": "Journalism I-IV", "levels": ["standard", "honors"], "grades": [9, 10, 11, 12] },
+        { "name": "Advanced Composition", "levels": ["standard"], "grades": [11, 12] }
+      ]
+    },
+    "math": {
+      "note": "4 math credits are required, including Algebra I, Geometry and two more beyond Geometry, and students must take math every year of high school. Many students take Algebra I (or Algebra I Advanced) in middle school, and some take Geometry Advanced in 8th grade. Middle-school credits count but the every-year rule still applies. After Algebra II the catalog groups courses into three themes: Quantitative Reasoning, Data/Statistics/Analytics, and Algebraic Foundations of Calculus. Most courses after Algebra II need Algebra II or Algebra II Advanced. Dual-enrollment college math (College Algebra, Precalculus, Statistics, Calculus I and II) is available through the local community college. The state's new Integrated Algebra 1 and 2 sequence is not in this catalog yet, so check whether it applies if she starts algebra in 9th grade.",
+      "sequences": [
+        {
+          "name": "Typical",
+          "steps": ["Algebra I", "Geometry", "Algebra II", "Precalculus Honors (or Statistics and Probability Honors, Data Science Honors, or AP Statistics)"],
+          "note": "Algebra I in 9th grade. AP Calculus AB is possible in 12th grade by doubling up (Algebra II can be taken alongside Geometry) or taking a summer course."
+        },
+        {
+          "name": "Accelerated",
+          "steps": ["Geometry or Geometry Advanced (G/T)", "Algebra II or Algebra II Advanced (G/T)", "Precalculus Honors or AP Precalculus", "AP Calculus AB or AP Statistics"],
+          "note": "For students who took Algebra I in 8th grade, as many do."
+        },
+        {
+          "name": "Highly accelerated",
+          "steps": ["Algebra II Advanced (G/T)", "AP Precalculus", "AP Calculus AB", "AP Calculus BC"],
+          "note": "For students who took Geometry Advanced in 8th grade. Advanced electives such as Linear Algebra and Differential Equations can follow."
+        },
+        {
+          "name": "Social-science / data focus",
+          "steps": ["Algebra II", "Statistics and Probability Honors or Data Science Honors", "AP Statistics"],
+          "note": "A good fit for a psychology interest. AP Statistics needs Algebra II and is open to any grade."
+        }
+      ],
+      "courses": [
+        { "name": "Algebra I", "levels": ["standard"], "grades": [9, 10, 11, 12], "note": "Algebra I Advanced is offered in middle school. The state Algebra I assessment is given in this course." },
+        { "name": "Geometry", "levels": ["standard", "gt"], "grades": [9, 10, 11, 12] },
+        { "name": "Algebra II", "levels": ["standard", "gt"], "grades": [9, 10, 11, 12], "note": "Can be taken at the same time as Geometry." },
+        { "name": "Advanced Algebra and Functions", "levels": ["standard"], "grades": [11, 12], "note": "Prepares students for a college credit-bearing math course." },
+        { "name": "Precalculus", "levels": ["honors", "ap"], "grades": [9, 10, 11, 12], "note": "Precalculus Honors leads to AP Calculus AB. AP Precalculus also opens the way to AP Calculus BC." },
+        { "name": "Mathematical Analysis and Trigonometry", "levels": ["honors"], "grades": [9, 10, 11, 12], "note": "Taking both together is an alternative route to AP Calculus." },
+        { "name": "Statistics and Probability", "levels": ["honors"], "grades": [9, 10, 11, 12] },
+        { "name": "Data Science", "levels": ["honors"], "grades": [9, 10, 11, 12] },
+        { "name": "AP Statistics", "levels": ["ap"], "grades": [9, 10, 11, 12], "note": "Prerequisite: Algebra II." },
+        { "name": "Discrete Mathematics", "levels": ["gt"], "grades": [10, 11, 12] },
+        { "name": "Business Calculus", "levels": ["gt"], "grades": [10, 11, 12] },
+        { "name": "AP Calculus AB", "levels": ["ap"], "grades": [10, 11, 12] },
+        { "name": "AP Calculus BC", "levels": ["ap"], "grades": [11, 12], "note": "Prerequisite: AP Calculus AB." },
+        { "name": "Linear Algebra", "levels": ["gt"], "grades": [11, 12] },
+        { "name": "Differential Equations", "levels": ["gt"], "grades": [11, 12] },
+        { "name": "College math (College Algebra, Precalculus, Statistics, Calculus)", "levels": ["dual-enrollment"], "note": "Taken through the local community college and needs counselor pre-approval. Students planning to take more advanced math in high school are advised against it." }
+      ]
+    },
+    "science": {
+      "note": "3 lab-science credits are required: one each in Earth/space, life and physical science. Biology (or Biology Advanced) is required, and the state Life Science assessment at its end counts for 20% of the course grade. Chemistry Advanced counts as either the Earth or the physical science credit. Chemistry Honors and Physics Honors are semester courses taken together for one physical-science credit.",
+      "sequences": [
+        {
+          "name": "Typical",
+          "steps": ["Earth/Space Science", "Biology", "Integrated Physical Science (or Chemistry Honors + Physics Honors)", "Science elective or AP science"]
+        },
+        {
+          "name": "Accelerated",
+          "steps": ["Biology Advanced (G/T)", "Chemistry Advanced (G/T)", "AP Physics 1", "AP Biology, AP Chemistry or AP Environmental Science"],
+          "note": "AP Physics 1 needs Geometry first and Algebra II taken before or alongside it."
+        },
+        {
+          "name": "Advanced with Earth science first",
+          "steps": ["Earth/Space Science Advanced (G/T)", "Biology Advanced (G/T)", "Chemistry Honors + Physics Honors", "AP science elective"]
+        }
+      ],
+      "courses": [
+        { "name": "Earth/Space Science", "levels": ["standard", "gt"], "grades": [9, 10] },
+        { "name": "Biology", "levels": ["standard", "gt"], "grades": [9, 10, 11], "note": "Standard Biology is for grades 10-11 and Biology Advanced for grades 9-10. One of them is required." },
+        { "name": "Chemistry", "levels": ["honors", "gt"], "grades": [10, 11, 12], "note": "Honors is a semester course and Advanced is a full year." },
+        { "name": "Physics", "levels": ["honors"], "grades": [10, 11, 12], "note": "Semester course, paired with Chemistry Honors." },
+        { "name": "Integrated Physical Science", "levels": ["standard"], "grades": [10, 11, 12] },
+        { "name": "AP Biology", "levels": ["ap"], "grades": [11, 12], "note": "Does not satisfy the life-science requirement (Biology does)." },
+        { "name": "AP Chemistry", "levels": ["ap"], "grades": [11, 12] },
+        { "name": "AP Environmental Science", "levels": ["ap"], "grades": [11, 12] },
+        { "name": "AP Physics 1", "levels": ["ap"], "grades": [11, 12] },
+        { "name": "AP Physics 2", "levels": ["ap"], "grades": [11, 12] },
+        { "name": "AP Physics C: Mechanics", "levels": ["ap"], "grades": [11, 12], "note": "Calculus must be taken before or alongside it." },
+        { "name": "AP Physics C: Electricity and Magnetism", "levels": ["ap"], "grades": [11, 12] },
+        { "name": "Anatomy and Physiology", "levels": ["standard"], "grades": [11, 12], "note": "Relevant to psychology and neuroscience interests." },
+        { "name": "Environmental Science", "levels": ["standard"], "grades": [12] },
+        { "name": "Forensic Science, Marine Science, Astronomy", "levels": ["standard"], "grades": [11, 12] }
+      ]
+    },
+    "social-studies": {
+      "note": "3 credits are required: U.S. History, American Government and Modern World History. AP U.S. History, AP U.S. Government and Politics, and AP World History: Modern can replace the matching requirement. The state Government assessment is given in American Government and counts for 20% of the grade. AP Government students take either the AP exam or the state test. American Government also covers financial-literacy topics.",
+      "sequences": [
+        {
+          "name": "Typical",
+          "steps": ["U.S. History", "American Government", "Modern World History", "Social studies elective(s)"],
+          "note": "Each course is also offered at the honors level."
+        },
+        {
+          "name": "Advanced and AP",
+          "steps": ["U.S. History Advanced (G/T) or AP U.S. History", "AP U.S. Government and Politics", "AP World History: Modern", "AP electives (AP Psychology, AP Macro/Microeconomics, AP European History)"]
+        },
+        {
+          "name": "Psychology option",
+          "steps": ["AP Psychology"],
+          "note": "Open in grades 11-12 as an elective beyond the three required credits. Psychology (semester) and Sociology (semester) are standard-level alternatives."
+        }
+      ],
+      "courses": [
+        { "name": "U.S. History", "levels": ["standard", "honors", "gt", "ap"], "grades": [9, 10, 11, 12] },
+        { "name": "American Government", "levels": ["standard", "honors"], "grades": [10, 11, 12] },
+        { "name": "AP U.S. Government and Politics", "levels": ["ap"], "grades": [10, 11, 12] },
+        { "name": "Modern World History", "levels": ["standard", "honors"], "grades": [11, 12] },
+        { "name": "AP World History: Modern", "levels": ["ap"], "grades": [11, 12] },
+        { "name": "AP Psychology", "levels": ["ap"], "grades": [11, 12] },
+        { "name": "Psychology", "levels": ["standard"], "grades": [11, 12], "note": "Semester course." },
+        { "name": "Sociology", "levels": ["standard"], "grades": [10, 11, 12], "note": "Semester course." },
+        { "name": "AP Human Geography", "levels": ["ap"], "grades": [9, 10, 11, 12], "note": "A common first AP for 9th graders." },
+        { "name": "AP Macroeconomics / AP Microeconomics", "levels": ["ap"], "grades": [11, 12] },
+        { "name": "Economics", "levels": ["standard"], "grades": [10, 11, 12], "note": "Semester course." },
+        { "name": "AP European History", "levels": ["ap"], "grades": [11, 12] },
+        { "name": "AP Comparative Government and Politics", "levels": ["ap"], "grades": [11, 12] },
+        { "name": "AP African American Studies", "levels": ["ap"], "grades": [10, 11, 12] },
+        { "name": "AP Seminar and AP Research (AP Capstone)", "levels": ["ap"], "grades": [10, 11, 12], "note": "Weighted research electives. AP Seminar is open in grades 10-12 and AP Research in 11-12." }
+      ]
+    },
+    "world-language": {
+      "note": "To meet the diploma's 'program choice' requirement, students earn either 2 credits in the same language or complete a CTE career academy. The catalog recommends a language even for CTE students. Offered languages include American Sign Language, Chinese, French, German, Italian, Latin, Russian and Spanish, but which ones run depends on the school. Spanish I and II can be taken in middle school for high-school credit.",
+      "sequences": [
+        {
+          "name": "Spanish",
+          "steps": ["Spanish I", "Spanish II (or Honors)", "Spanish III (or Honors)", "Spanish IV Honors", "AP Spanish Language and Culture"],
+          "note": "If Spanish I or II is done in middle school, students can reach AP Spanish Language or AP Spanish Literature and then Spanish VI Advanced."
+        },
+        {
+          "name": "Other languages",
+          "steps": ["Level I", "Level II (or Honors)", "Level III (or Honors)", "Level IV Honors", "AP (level IV or V, depending on language)"]
+        }
+      ],
+      "courses": [
+        { "name": "Spanish I", "levels": ["standard"], "grades": [9, 10, 11, 12] },
+        { "name": "Spanish II", "levels": ["standard", "honors"], "grades": [9, 10, 11, 12] },
+        { "name": "Spanish III", "levels": ["standard", "honors"], "grades": [9, 10, 11, 12] },
+        { "name": "Spanish IV", "levels": ["honors"], "grades": [10, 11, 12] },
+        { "name": "AP Spanish Language and Culture", "levels": ["ap"], "grades": [11, 12] },
+        { "name": "AP Spanish Literature and Culture", "levels": ["ap"], "grades": [11, 12] },
+        { "name": "Spanish VI", "levels": ["gt"], "grades": [11, 12] },
+        { "name": "American Sign Language I-III", "levels": ["standard"] },
+        { "name": "French, Chinese, German, Italian, Latin, Russian I-IV/V", "levels": ["standard", "honors", "ap"], "note": "The AP level is V for Chinese and French and IV for German, Italian and Latin. Russian has no AP level." }
+      ]
+    },
+    "arts": {
+      "note": "1 fine-arts credit is required, and every full-credit theatre course counts. The district offers a Comprehensive Arts Pathway, which leads to an arts recognition at graduation. It requires 4 fine-arts credits in grades 9-12, at least 3 in one discipline such as theatre, plus a capstone, a juried performance or audition, or an arts credential. Theatre company courses involve performances outside school hours, capped at about 25-30 hours a year, and students are encouraged to join the after-school main-stage productions. There is no 'Theatre Arts II-IV'; after Theatre Arts I, students move into the repeatable company courses.",
+      "sequences": [
+        {
+          "name": "Theatre",
+          "steps": ["Theatre Arts I", "Theatre Company Advanced (G/T)", "Theatre Company or Musical Theatre Company Advanced (G/T)", "Theatre Seminar Advanced (G/T)"],
+          "note": "This is the catalog's four-year theatre sequence. Theatre Company and Musical Theatre Company can be repeated for credit. Students can skip Theatre Arts I by application and audition. Technical Theatre (semester, grades 10-12) can be added for design and technical work."
+        },
+        {
+          "name": "Musical theatre",
+          "steps": ["Theatre Arts I", "Musical Theatre Company Advanced (G/T)", "Musical Theatre Company Advanced (G/T)", "Theatre Seminar Advanced (G/T)"],
+          "note": "A choir or vocal ensemble course alongside helps with singing auditions."
+        }
+      ],
+      "courses": [
+        { "name": "Theatre Arts I", "levels": ["standard"], "grades": [9, 10, 11, 12], "note": "Introductory performance course. Students attend some live productions after school." },
+        { "name": "Theatre Company", "levels": ["standard", "gt"], "grades": [9, 10, 11, 12], "note": "Students act as a production company of directors, writers, actors, designers and technicians. The Advanced level adds leadership roles and a digital portfolio. Prerequisite: Theatre Arts I or audition. Repeatable." },
+        { "name": "Musical Theatre Company", "levels": ["standard", "gt"], "grades": [9, 10, 11, 12], "note": "Same format as Theatre Company, built around musicals. Repeatable." },
+        { "name": "Theatre Seminar", "levels": ["gt"], "grades": [10, 11, 12], "note": "Original work, portfolio and independent research, tied to the school's productions. Repeatable." },
+        { "name": "Technical Theatre", "levels": ["standard"], "grades": [10, 11, 12], "note": "Semester course in set, lighting, sound, costume and props. Does not meet the fine-arts credit on its own." },
+        { "name": "Unified Theatre", "levels": ["standard"], "grades": [9, 10, 11, 12], "note": "Semester course for students with and without disabilities." },
+        { "name": "Concert Choir / Chamber Choir / Vocal Ensemble", "levels": ["standard", "gt"] },
+        { "name": "Dance I-IV", "levels": ["standard"] },
+        { "name": "AP Music Theory", "levels": ["ap"], "grades": [10, 11, 12] },
+        { "name": "AP Art History", "levels": ["ap"], "grades": [10, 11, 12] },
+        { "name": "Art I-V / Photography I-IV", "levels": ["standard", "honors", "gt", "ap"], "note": "Upper levels lead to the AP Art and Design portfolios." }
+      ]
+    },
+    "physical-education": {
+      "note": "0.5 credit is required: Lifetime Fitness in 9th grade. Other PE courses are electives.",
+      "sequences": [
+        { "name": "Required", "steps": ["Lifetime Fitness (grade 9, semester)"] }
+      ],
+      "courses": [
+        { "name": "Lifetime Fitness", "levels": ["standard"], "grades": [9] },
+        { "name": "Aerobic Conditioning and Weight Training, Strength and Conditioning, Specialty Sports, Sport for Life", "levels": ["standard"], "grades": [10, 11, 12] }
+      ]
+    },
+    "health": {
+      "note": "1 credit is required, split into two semester courses: Health I in grade 9 and Health II in grade 11 or 12. Health I and Lifetime Fitness must be passed before promotion to 12th grade.",
+      "sequences": [
+        { "name": "Required", "steps": ["Health I (grade 9, semester)", "Health II (grade 11 or 12, semester)"] }
+      ],
+      "courses": [
+        { "name": "Health I", "levels": ["standard"], "grades": [9] },
+        { "name": "Health II", "levels": ["standard"], "grades": [11, 12] },
+        { "name": "Current Health Issues", "levels": ["standard"], "grades": [10, 11, 12] }
+      ]
+    },
+    "technology-education": {
+      "note": "1 credit in computer science, engineering or technology education is required, from an approved list. Exploring Computer Science and Foundations of Technology can also be taken in middle school for high-school credit.",
+      "sequences": [
+        {
+          "name": "Pick one",
+          "steps": ["Foundations of Technology, Exploring Computer Science Honors, AP Computer Science Principles, or Introduction to Engineering Design Advanced"],
+          "note": "Any one of these meets the requirement. AP Computer Science Principles is weighted and open to all grades."
+        }
+      ],
+      "courses": [
+        { "name": "Foundations of Technology", "levels": ["standard"], "grades": [9, 10, 11, 12] },
+        { "name": "Exploring Computer Science", "levels": ["honors"], "grades": [9, 10, 11, 12] },
+        { "name": "AP Computer Science Principles", "levels": ["ap"], "grades": [9, 10, 11, 12] },
+        { "name": "Introduction to Engineering Design", "levels": ["gt"], "grades": [9, 10, 11, 12] },
+        { "name": "AP Computer Science A", "levels": ["ap"], "grades": [10, 11, 12], "note": "Can count as one of the four math credits but should not be the last math course taken." }
+      ]
+    },
+    "financial-literacy": {
+      "note": "The 2027-28 catalog lists no separate financial-literacy graduation requirement. Financial-literacy topics are taught inside American Government, and an AP personal-finance course is available as an elective.",
+      "sequences": [
+        {
+          "name": "Optional",
+          "steps": ["AP Business with Personal Finance"],
+          "note": "Elective, grades 10-12. Also counts toward a business career academy."
+        }
+      ],
+      "courses": [
+        { "name": "AP Business with Personal Finance", "levels": ["ap"], "grades": [10, 11, 12] }
+      ]
+    }
+  }
+}

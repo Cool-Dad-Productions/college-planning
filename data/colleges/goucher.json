@@ -1,0 +1,131 @@
+{
+  "$schema": "../schema/college.schema.json",
+  "id": "goucher",
+  "name": "Goucher College",
+  "shortName": "Goucher",
+  "tier": "safety",
+  "location": { "city": "Towson", "state": "MD" },
+  "type": "private",
+  "website": "https://www.goucher.edu/become/apply/first-year-students",
+  "note": "Goucher no longer has a theatre major. Theatre is now only a minor, or a focus inside the Integrative Arts Studies major. See the Drama lens.",
+  "profile": {
+    "admitRate": 0.819,
+    "dataYear": "2025-2026 Common Data Set (fall 2025 entering class)",
+    "gpaMid50": null,
+    "avgGpa": 3.22,
+    "satMid50": [1100, 1320],
+    "actMid50": [26, 32],
+    "top10Pct": 0.27,
+    "note": "2,300 admitted out of 2,808 applicants. These numbers describe students who enrolled (265 students). Only 23% sent SAT scores and 3% (9 students) sent ACT scores, so the test ranges are rough. The CDS lists the ACT 25th percentile as 25.75, shown here as 26. Top-10% share is from the 38% who reported a class rank.",
+    "source": "https://www.goucher.edu/institutional-effectiveness/documents/Common-Data-Set-2025-2026.pdf",
+    "checked": "2026-12-20"
+  },
+  "coursework": [
+    {
+      "key": "english",
+      "requiredYears": 4,
+      "recommendedYears": null,
+      "source": "https://www.goucher.edu/become/apply/admissions-requirements",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "math",
+      "requiredYears": 4,
+      "recommendedYears": null,
+      "courses": ["Algebra I", "Geometry", "Algebra II"],
+      "note": "4 years of math, including Algebra I, Geometry and Algebra II. Goucher says it looks at what your school offers.",
+      "source": "https://www.goucher.edu/become/apply/admissions-requirements",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "science",
+      "requiredYears": 3,
+      "recommendedYears": null,
+      "labYears": 3,
+      "recommendedCourses": ["Biology", "Chemistry"],
+      "note": "The admissions page asks for 3 years of lab science, ideally including Biology and Chemistry. The Common Data Set says only 2 of the 3 must be labs (3 recommended). We follow the admissions page: plan on 3 labs.",
+      "source": "https://www.goucher.edu/become/apply/admissions-requirements",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "social-studies",
+      "requiredYears": 3,
+      "recommendedYears": null,
+      "source": "https://www.goucher.edu/become/apply/admissions-requirements",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "world-language",
+      "requiredYears": 2,
+      "recommendedYears": 4,
+      "sameLanguage": true,
+      "note": "2 years of the same language are required. The 4-year recommendation comes from Goucher's Common Data Set, not the admissions page.",
+      "source": "https://www.goucher.edu/become/apply/admissions-requirements",
+      "checked": "2026-12-20"
+    }
+  ],
+  "testing": {
+    "policy": "optional",
+    "apIbNote": "AP scores of 4 or 5 usually earn Goucher credit. IB higher-level scores of 5 or more earn credit. AP Psychology 4 or 5 counts for Intro Psychology.",
+    "note": "Test-optional since 2006, for admission and merit scholarships. You can upload a screenshot or PDF of your scores after you apply. There is no application fee.",
+    "source": "https://www.goucher.edu/become/apply/admissions-requirements",
+    "checked": "2026-12-20"
+  },
+  "application": {
+    "platforms": ["Common App"],
+    "supplementalEssays": 0,
+    "teacherRecs": 1,
+    "counselorRec": true,
+    "interview": "none",
+    "demonstratedInterest": "considered",
+    "note": "You send your transcript, the Common App essay, one letter from an academic teacher, and the school report from your counselor. A counselor letter is recommended but not required. No extra Goucher essay or interview is listed. The Common Data Set marks grades and course rigor as \"very important\", and interest in Goucher as \"considered\". No application fee.",
+    "source": "https://www.goucher.edu/become/apply/first-year-students",
+    "checked": "2026-12-20"
+  },
+  "majors": {
+    "drama": {
+      "program": "Integrative Arts Studies (theatre focus) or Theatre minor",
+      "school": "Goucher College (no separate schools)",
+      "degree": "BA",
+      "audition": "none",
+      "prescreen": false,
+      "portfolio": "none",
+      "admission": "declare-later",
+      "differsFromGeneral": false,
+      "recommendedCourses": [
+        { "subject": "arts", "course": "Theatre (every year if you can)" },
+        { "subject": "english", "course": "Honors/AP English (reading plays)" }
+      ],
+      "note": "There is NO theatre major at Goucher. Goucher's program list shows theatre only as a minor. The closest real option is the Integrative Arts Studies major, where you can focus on theatre (or dance, music, creative writing and more), and you can add the theatre minor. No audition or portfolio is needed. Goucher does still have a dance major. Goucher's pages don't name the degree for Integrative Arts Studies; BA is our best reading, so check the catalog.",
+      "source": "https://www.goucher.edu/learn/undergraduate-programs/integrative-arts-studies/",
+      "checked": "2026-12-20"
+    },
+    "psychology": {
+      "program": "Psychology",
+      "school": "Goucher College (no separate schools)",
+      "degree": "BA",
+      "audition": "none",
+      "prescreen": false,
+      "portfolio": "none",
+      "admission": "declare-later",
+      "differsFromGeneral": false,
+      "recommendedCourses": [
+        { "subject": "math", "course": "AP Statistics" },
+        { "subject": "science", "course": "Biology (Honors/AP if you can)" },
+        { "subject": "social-studies", "course": "AP Psychology (a 4 or 5 counts for Intro Psychology)" }
+      ],
+      "note": "No extra admission step. The major is 40 credits and needs a C- or better in each class. It includes statistics and a research methods class, plus a senior capstone. A 3-year fast-track option is offered.",
+      "source": "https://www.goucher.edu/learn/undergraduate-programs/psychology/documents/26-27-Psychology-Major-Checklist.pdf",
+      "checked": "2026-12-20"
+    }
+  },
+  "deadlines": {
+    "items": [
+      { "round": "EA", "typical": "Nov 15", "note": "Non-binding. Decisions roll out after you apply." },
+      { "round": "RD", "typical": "Jan 15", "note": "Non-binding. Decisions roll out after you apply." }
+    ],
+    "note": "Goucher has no Early Decision. Deposit is due May 1. Dates shift a little each year.",
+    "source": "https://www.goucher.edu/become/apply/first-year-students",
+    "checked": "2026-12-20"
+  }
+}

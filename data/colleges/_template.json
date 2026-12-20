@@ -1,0 +1,108 @@
+{
+  "$schema": "../schema/college.schema.json",
+  "id": "short-name-matching-file-name",
+  "name": "Full College Name",
+  "shortName": "Short",
+  "tier": "target",
+  "location": { "city": "City", "state": "MD" },
+  "type": "private",
+  "website": "https://admissions.example.edu/",
+  "profile": {
+    "admitRate": 0.5,
+    "dataYear": "2024-2025 Common Data Set",
+    "gpaMid50": null,
+    "avgGpa": null,
+    "satMid50": [1200, 1400],
+    "actMid50": [26, 31],
+    "top10Pct": null,
+    "source": "https://example.edu/common-data-set",
+    "checked": "2026-12-20"
+  },
+  "coursework": [
+    {
+      "key": "english",
+      "requiredYears": 4,
+      "recommendedYears": null,
+      "source": "https://example.edu/admissions/requirements",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "math",
+      "requiredYears": 3,
+      "recommendedYears": 4,
+      "courses": ["Algebra I", "Geometry", "Algebra II"],
+      "recommendedCourses": ["Precalculus"],
+      "note": "Anything worth knowing, including conflicts between sources.",
+      "source": "https://example.edu/admissions/requirements",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "science",
+      "requiredYears": 3,
+      "recommendedYears": 4,
+      "labYears": 2,
+      "source": "https://example.edu/admissions/requirements",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "world-language",
+      "requiredYears": 2,
+      "recommendedYears": 3,
+      "sameLanguage": true,
+      "source": "https://example.edu/admissions/requirements",
+      "checked": "2026-12-20"
+    }
+  ],
+  "testing": {
+    "policy": "optional",
+    "apIbNote": "Optional: how AP/IB scores are used.",
+    "source": "https://example.edu/admissions/testing",
+    "checked": "2026-12-20"
+  },
+  "application": {
+    "platforms": ["Common App"],
+    "supplementalEssays": 1,
+    "teacherRecs": 1,
+    "counselorRec": true,
+    "interview": "optional",
+    "demonstratedInterest": "considered",
+    "source": "https://example.edu/admissions/apply",
+    "checked": "2026-12-20"
+  },
+  "majors": {
+    "drama": {
+      "program": "Theatre",
+      "school": "College of Arts & Sciences",
+      "degree": "BA",
+      "audition": "none",
+      "prescreen": false,
+      "portfolio": "none",
+      "admission": "declare-later",
+      "differsFromGeneral": false,
+      "recommendedCourses": [{ "subject": "arts", "course": "Theatre" }],
+      "source": "https://example.edu/theatre",
+      "checked": "2026-12-20"
+    },
+    "psychology": {
+      "program": "Psychology",
+      "school": "College of Arts & Sciences",
+      "degree": "BA",
+      "audition": "none",
+      "prescreen": false,
+      "portfolio": "none",
+      "admission": "declare-later",
+      "differsFromGeneral": false,
+      "recommendedCourses": [{ "subject": "math", "course": "AP Statistics" }],
+      "source": "https://example.edu/psychology",
+      "checked": "2026-12-20"
+    }
+  },
+  "deadlines": {
+    "items": [
+      { "round": "EA", "typical": "Nov 1" },
+      { "round": "RD", "typical": "Jan 15" }
+    ],
+    "source": "https://example.edu/admissions/deadlines",
+    "checked": "2026-12-20"
+  }
+}

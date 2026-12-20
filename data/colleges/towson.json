@@ -1,0 +1,139 @@
+{
+  "$schema": "../schema/college.schema.json",
+  "id": "towson",
+  "name": "Towson University",
+  "shortName": "Towson",
+  "tier": "safety",
+  "location": { "city": "Towson", "state": "MD" },
+  "type": "public",
+  "website": "https://www.towson.edu/admissions/undergrad/freshmen/",
+  "profile": {
+    "admitRate": 0.836,
+    "dataYear": "2026-2027 Common Data Set (fall 2026 entering class)",
+    "gpaMid50": null,
+    "avgGpa": 3.74,
+    "satMid50": [930, 1240],
+    "actMid50": [18, 27],
+    "top10Pct": 0.122,
+    "note": "18,747 admitted out of 22,420 applicants. The previous year (2025-26 CDS) was about 81%. These numbers describe students who enrolled. Towson's own freshman profile page, which counts admitted students, shows a weighted GPA middle 50% of 3.19-4.15 and SAT 1030-1320. Only 21% of students sent SAT scores.",
+    "source": "https://www.towson.edu/ir/documents/cds_c_2627.pdf",
+    "checked": "2026-12-20"
+  },
+  "coursework": [
+    {
+      "key": "english",
+      "requiredYears": 4,
+      "recommendedYears": null,
+      "note": "Must include composition, English literature and American literature.",
+      "source": "https://catalog.towson.edu/undergraduate/admissions/undergraduate-admissions/guidelines-freshman-admission/",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "math",
+      "requiredYears": 4,
+      "recommendedYears": null,
+      "courses": ["Algebra I", "Geometry", "Algebra II"],
+      "source": "https://catalog.towson.edu/undergraduate/admissions/undergraduate-admissions/guidelines-freshman-admission/",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "science",
+      "requiredYears": 3,
+      "recommendedYears": null,
+      "labYears": 2,
+      "note": "The catalog and Common Data Set say 2 of the 3 years need labs. The admissions FAQ says competitive applicants take 3 years of lab science, so aim for 3 labs.",
+      "source": "https://catalog.towson.edu/undergraduate/admissions/undergraduate-admissions/guidelines-freshman-admission/",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "social-studies",
+      "requiredYears": 3,
+      "recommendedYears": null,
+      "source": "https://catalog.towson.edu/undergraduate/admissions/undergraduate-admissions/guidelines-freshman-admission/",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "world-language",
+      "requiredYears": 2,
+      "recommendedYears": null,
+      "sameLanguage": true,
+      "note": "The admissions FAQ says 2 years of the same language. The catalog lets some technology, computer science or sign language classes count instead.",
+      "source": "https://www.towson.edu/admissions/undergrad/freshmen/faq.html",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "academic-electives",
+      "requiredYears": 6,
+      "recommendedYears": null,
+      "note": "6 more academic classes on top of the core subjects (22 units in all).",
+      "source": "https://catalog.towson.edu/undergraduate/admissions/undergraduate-admissions/guidelines-freshman-admission/",
+      "checked": "2026-12-20"
+    }
+  ],
+  "testing": {
+    "policy": "optional",
+    "apIbNote": "AP and IB scores are not part of the application. Qualifying scores earn Towson credit after you enroll.",
+    "note": "Permanently test-optional, for admission and for scholarships. Scores you send can't hurt you. If you send them, they must arrive by the Nov 1 Early Action deadline. Towson superscores.",
+    "source": "https://www.towson.edu/admissions/undergrad/freshmen/faq.html",
+    "checked": "2026-12-20"
+  },
+  "application": {
+    "platforms": ["Common App"],
+    "supplementalEssays": 0,
+    "teacherRecs": 0,
+    "counselorRec": false,
+    "interview": "none",
+    "demonstratedInterest": "not-considered",
+    "note": "The Common App essay and activities list are what count. No recommendation letters are asked for. The Common Data Set marks recommendations, interviews and demonstrated interest as \"not considered\". The Honors College has its own extra essay, due Nov 1.",
+    "source": "https://www.towson.edu/admissions/undergrad/freshmen/",
+    "checked": "2026-12-20"
+  },
+  "majors": {
+    "drama": {
+      "program": "Acting",
+      "school": "Department of Theatre Arts (College of Fine Arts and Communication)",
+      "degree": "BFA",
+      "audition": "required",
+      "prescreen": false,
+      "portfolio": "none",
+      "admission": "direct",
+      "differsFromGeneral": true,
+      "recommendedCourses": [
+        { "subject": "arts", "course": "Theatre (every year if you can)" },
+        { "subject": "english", "course": "Honors/AP English (reading plays)" }
+      ],
+      "note": "The BFA in Acting needs two things: getting into Towson, and passing a live audition. The audition is one 1-2 minute contemporary monologue from a published play, plus a talk with faculty. Other path: the BA/BS in Theatre Arts (Theatre Studies, or Design and Production) has no audition. If the BFA audition doesn't work out, you can still major in Theatre Arts and try again in your first year.",
+      "source": "https://www.towson.edu/cofac/departments/theatre/undergrad/admission/audition.html",
+      "checked": "2026-12-20"
+    },
+    "psychology": {
+      "program": "Psychology",
+      "school": "Department of Psychology (College of Liberal Arts)",
+      "degree": "BA/BS",
+      "audition": "none",
+      "prescreen": false,
+      "portfolio": "none",
+      "admission": "direct",
+      "differsFromGeneral": false,
+      "recommendedCourses": [
+        { "subject": "math", "course": "AP Statistics" },
+        { "subject": "science", "course": "Biology (Honors/AP if you can)" },
+        { "subject": "social-studies", "course": "AP Psychology" },
+        { "subject": "world-language", "course": "Keep going with one language (the BA needs it through the intermediate level)" }
+      ],
+      "note": "No extra admission step. Towson doesn't look at your intended major when it reviews your application. The major needs a college math class with a C or better, plus statistics and research methods. The BA and BS are the same except the BA adds a language through the intermediate level.",
+      "source": "https://catalog.towson.edu/undergraduate/liberal-arts/psychology/psychology/",
+      "checked": "2026-12-20"
+    }
+  },
+  "deadlines": {
+    "items": [
+      { "round": "EA", "typical": "Nov 1", "note": "Non-binding. Also the deadline for merit scholarships and the Honors College. Decision by mid-January." },
+      { "round": "RD", "typical": "Feb 1", "note": "Decision by late February or early March." },
+      { "round": "Audition", "typical": "Mid-Dec", "lens": "drama", "note": "BFA Acting audition, held in person on one Saturday. Dec 12 for fall 2027 entry. Sign up on the theatre department's page." }
+    ],
+    "note": "Dates shift a little each year. The audition date is from the Theatre Arts audition page.",
+    "source": "https://www.towson.edu/admissions/undergrad/freshmen/",
+    "checked": "2026-12-20"
+  }
+}

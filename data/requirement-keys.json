@@ -1,0 +1,28 @@
+{
+  "$comment": "Canonical row list for the requirements matrix. College files may only use coursework keys listed here.",
+  "categories": [
+    { "id": "coursework", "letter": "A", "label": "High-school coursework" },
+    { "id": "testing", "letter": "B", "label": "Testing" },
+    { "id": "profile", "letter": "C", "label": "Admitted-student profile" },
+    { "id": "application", "letter": "D", "label": "Application" },
+    { "id": "major", "letter": "E", "label": "Major lens" },
+    { "id": "deadlines", "letter": "F", "label": "Deadlines" }
+  ],
+  "coursework": [
+    { "key": "english", "label": "English" },
+    {
+      "key": "math",
+      "label": "Math",
+      "sequence": ["Algebra I", "Geometry", "Algebra II", "Precalculus", "Calculus"]
+    },
+    { "key": "science", "label": "Science", "hasLabs": true },
+    { "key": "social-studies", "label": "Social studies / history" },
+    { "key": "world-language", "label": "World language" },
+    { "key": "arts", "label": "Fine arts" },
+    { "key": "physical-education", "label": "Physical education" },
+    { "key": "health", "label": "Health" },
+    { "key": "technology-education", "label": "Technology education" },
+    { "key": "financial-literacy", "label": "Financial literacy" },
+    { "key": "academic-electives", "label": "Academic electives" }
+  ]
+}
