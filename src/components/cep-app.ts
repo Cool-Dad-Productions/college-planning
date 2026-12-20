@@ -293,7 +293,7 @@ export class CepApp extends LitElement {
       <h3>Privacy</h3>
       <p>Nothing you click here is uploaded. Your theme choice is saved only in this browser.</p>
       <p>
-        <a href="https://github.com/colestrode/college-planning" target="_blank" rel="noopener"
+        <a href="https://github.com/Cool-Dad-Productions/college-planning" target="_blank" rel="noopener"
           >Source code and data on GitHub</a
         >
       </p>
