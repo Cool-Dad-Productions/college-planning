@@ -33,7 +33,7 @@
 | D8 | Major lenses | **Drama** and **Psychology**. The data model allows more to be added later. |
 | D9 | Site name and domain | **"College Entrance Planner"** at **`college.cooldad.computer`**. |
 | D10 | Primary audience | **Both** parent and student. Copy is written for the student. |
-| D11 | Theme | M3 color scheme from a teal/purple seed. The exact seed is picked in M0 with Material Theme Builder. |
+| D11 | Theme | M3 color scheme from a pink/purple seed (originally teal/purple; primary switched to pink 2026-12-20). |
 
 ---
 
@@ -293,7 +293,7 @@ The site and repo are public, so:
 | Q3 | Cost data | Not in v1. Future enhancement. |
 | Q4 | Additional major lens | Psychology. |
 | Q5 | Title and domain | "College Entrance Planner" at `college.cooldad.computer`. |
-| Q6 | Audience and theme | Defaults: both parent and student, copy written for the student, teal/purple seed. |
+| Q6 | Audience and theme | Defaults: both parent and student, copy written for the student, pink/purple seed. |
 
 ---
 
@@ -332,6 +332,7 @@ The site and repo are public, so:
 | 2026-12-20 | UMD Psychology is a **Limited Enrollment Program** (confirmed). UMD and NYU are test-optional only through fall 2027 / 2027-28 entry, so testing must be re-checked before she applies. UMD's "target" tier is generous: 76% of admits were in the top 10%. |
 | 2026-12-20 | **Maryland math is changing.** State policy replaces Algebra I → Geometry → Algebra II with Integrated Algebra 1 and 2 plus pathway courses; districts may start in 2027-28 and must by 2028-29. COMAR has not been rewritten yet. Her district's 2027-28 catalog still lists the old sequence. Re-check in the 2027 refresh. |
 | 2026-12-20 | M3 theme generated with `@material/material-color-utilities` (the library behind Material Theme Builder): primary seed `#00838F` (teal), tertiary `#7E57C2` (purple). `scripts/generate-theme.ts` regenerates it. |
+| 2026-12-20 | Primary seed changed from teal `#00838F` to pink `#D63A92`; tertiary purple unchanged. Favicon and `theme-color` follow the new primary `#8d4769`. |
 | 2026-12-20 | `@material/web` has no stable segmented button, top app bar or data table, so these are small custom Lit components on M3 tokens. Added `npm run privacy`, a CI check that fails if her school or district name appears anywhere in the repo (it matches hashed terms, so the names never appear in the repo). |
 
 **Approved by:** Cole **Date:** 2026-12-20
