@@ -146,3 +146,22 @@ export interface TimelineItem {
   text: string;
   lens?: string;
 }
+
+export type PlanStatus = 'required' | 'recommended' | 'optional';
+
+export interface CoursePlan {
+  checked: string;
+  note?: string;
+  tracks: { id: string; label: string; summary: string }[];
+  rows: { id: string; label: string; subject?: string }[];
+  entries: {
+    row: string;
+    grade: number;
+    course: string;
+    alt?: string;
+    note?: string;
+    track?: string;
+    lens?: string;
+    status?: PlanStatus;
+  }[];
+}

@@ -7,8 +7,10 @@ import './cep-controls.ts';
 import './cep-matrix.ts';
 import './cep-college-detail.ts';
 import './cep-timeline.ts';
+import './cep-course-plan.ts';
 import { shared } from '../theme/shared.ts';
 import { buildMatrix } from '../lib/merge.ts';
+import { buildCoursePlan } from '../lib/course-plan.ts';
 import { parseState, serializeState, type AppState, type Route } from '../lib/url-state.ts';
 import { formatChecked } from '../lib/freshness.ts';
 import * as data from '../data.ts';
@@ -103,6 +105,13 @@ export class CepApp extends LitElement {
         font: var(--cep-body-small);
         color: var(--md-sys-color-on-surface-variant);
       }
+      .view-section {
+        display: grid;
+        gap: 12px;
+      }
+      .view-section > h2 {
+        font: var(--cep-headline-small);
+      }
       .about {
         max-width: 72ch;
         display: grid;
@@ -147,6 +156,7 @@ export class CepApp extends LitElement {
       location.hash,
       data.colleges.map((c) => c.id),
       data.lenses.map((l) => l.id),
+      data.coursePlan.tracks.map((t) => t.id),
     );
   }
 
@@ -196,6 +206,10 @@ export class CepApp extends LitElement {
     return this.state.colleges ?? data.colleges.map((c) => c.id);
   }
 
+  private get track(): string {
+    return this.state.track ?? data.coursePlan.tracks[0].id;
+  }
+
   private get search(): string {
     const s = serializeState(
       { ...this.state, route: { name: 'requirements' } },
@@ -229,11 +243,33 @@ export class CepApp extends LitElement {
         ></cep-college-detail>`;
       case 'timeline':
         return html`${this.renderControls()}
-          <cep-timeline
-            .items=${data.timeline}
-            .lenses=${lenses}
-            .colleges=${selected}
-          ></cep-timeline>`;
+          <section class="view-section" aria-labelledby="courses-heading">
+            <h2 id="courses-heading">Recommended courses by year</h2>
+            <cep-course-plan
+              .plan=${data.coursePlan}
+              .rows=${buildCoursePlan({
+                plan: data.coursePlan,
+                track: this.track,
+                lenses,
+                colleges: selected,
+                baseline: data.baseline,
+              })}
+              .track=${this.track}
+              .catalogLabel=${data.catalog.label}
+              @track-change=${(e: CustomEvent<string>) =>
+                this.setState({
+                  track: e.detail === data.coursePlan.tracks[0].id ? null : e.detail,
+                })}
+            ></cep-course-plan>
+          </section>
+          <section class="view-section" aria-labelledby="milestones-heading">
+            <h2 id="milestones-heading">Milestones by year</h2>
+            <cep-timeline
+              .items=${data.timeline}
+              .lenses=${lenses}
+              .colleges=${selected}
+            ></cep-timeline>
+          </section>`;
       case 'about':
         return this.renderAbout();
       default:

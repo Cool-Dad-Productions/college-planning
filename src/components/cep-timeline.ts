@@ -48,7 +48,7 @@ export class CepTimeline extends LitElement {
         grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
         gap: 16px;
       }
-      .grade h2 {
+      .grade h3 {
         display: flex;
         align-items: center;
         gap: 8px;
@@ -154,9 +154,9 @@ export class CepTimeline extends LitElement {
         ${[9, 10, 11, 12].map(
           (g) =>
             html`<section class="grade card" aria-labelledby=${`grade-${g}`}>
-              <h2 id=${`grade-${g}`}>
+              <h3 id=${`grade-${g}`}>
                 <span class="num" aria-hidden="true">${g}</span>${g}th grade
-              </h2>
+              </h3>
               <ol>
                 ${this.entriesFor(g).map(
                   (e) =>

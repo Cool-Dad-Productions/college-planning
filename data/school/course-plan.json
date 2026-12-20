@@ -1,0 +1,405 @@
+{
+  "$schema": "../schema/course-plan.schema.json",
+  "$comment": "Suggested courses for each year of high school, drawn from catalog.json. Entries without a track apply to every track. Entries with a lens show only when that lens is selected. Rows with a subject get a Required / Recommended / Optional badge from the selected colleges and the Maryland baseline; other rows use each entry's status.",
+  "checked": "2026-12-20",
+  "note": "This is a starting point, not a schedule. Course levels are up to you: take the most challenging level you can do well in. Plan each year with your counselor, because not every course runs every year at every school.",
+  "tracks": [
+    {
+      "id": "standard",
+      "label": "Algebra I in 9th",
+      "summary": "Algebra I in 9th grade, with honors courses where they fit."
+    },
+    {
+      "id": "accelerated",
+      "label": "Algebra I in 8th",
+      "summary": "Algebra I done in middle school, with Advanced (G/T) and AP courses."
+    }
+  ],
+  "rows": [
+    { "id": "english", "label": "English", "subject": "english" },
+    { "id": "math", "label": "Math", "subject": "math" },
+    { "id": "science", "label": "Science", "subject": "science" },
+    { "id": "social-studies", "label": "Social studies", "subject": "social-studies" },
+    { "id": "world-language", "label": "World language", "subject": "world-language" },
+    { "id": "arts", "label": "Fine arts", "subject": "arts" },
+    { "id": "other", "label": "PE, health and technology" },
+    { "id": "electives", "label": "Electives" }
+  ],
+  "entries": [
+    {
+      "row": "english",
+      "grade": 9,
+      "track": "standard",
+      "course": "English 9 Honors",
+      "alt": "or English 9"
+    },
+    {
+      "row": "english",
+      "grade": 9,
+      "track": "accelerated",
+      "course": "English 9 Advanced (G/T)",
+      "alt": "or Humanities I Advanced (teacher recommendation)"
+    },
+    {
+      "row": "english",
+      "grade": 10,
+      "track": "standard",
+      "course": "English 10 Honors",
+      "alt": "or English 10",
+      "note": "The state English 10 test is given in this course."
+    },
+    {
+      "row": "english",
+      "grade": 10,
+      "track": "accelerated",
+      "course": "English 10 Advanced (G/T)",
+      "alt": "or Humanities II Advanced",
+      "note": "The state English 10 test is given in this course."
+    },
+    {
+      "row": "english",
+      "grade": 11,
+      "track": "standard",
+      "course": "English 11 Honors",
+      "alt": "or AP English Language and Composition"
+    },
+    {
+      "row": "english",
+      "grade": 11,
+      "track": "accelerated",
+      "course": "AP English Language and Composition",
+      "alt": "or Humanities III AP"
+    },
+    {
+      "row": "english",
+      "grade": 12,
+      "track": "standard",
+      "course": "English 12 Honors",
+      "alt": "or AP English Literature and Composition"
+    },
+    {
+      "row": "english",
+      "grade": 12,
+      "track": "accelerated",
+      "course": "AP English Literature and Composition",
+      "alt": "or Humanities IV AP"
+    },
+
+    {
+      "row": "math",
+      "grade": 9,
+      "track": "standard",
+      "course": "Algebra I",
+      "note": "The state is moving to Integrated Algebra 1. Check the 2027-28 catalog to see which one you'll take."
+    },
+    {
+      "row": "math",
+      "grade": 9,
+      "track": "accelerated",
+      "course": "Geometry Advanced (G/T)",
+      "alt": "or Geometry"
+    },
+    {
+      "row": "math",
+      "grade": 10,
+      "track": "standard",
+      "course": "Geometry",
+      "note": "Taking Algebra II alongside Geometry opens a path to AP Calculus AB in 12th grade."
+    },
+    {
+      "row": "math",
+      "grade": 10,
+      "track": "accelerated",
+      "course": "Algebra II Advanced (G/T)",
+      "alt": "or Algebra II"
+    },
+    {
+      "row": "math",
+      "grade": 11,
+      "track": "standard",
+      "course": "Algebra II",
+      "alt": "or Algebra II Advanced (G/T)"
+    },
+    {
+      "row": "math",
+      "grade": 11,
+      "track": "accelerated",
+      "course": "Precalculus Honors",
+      "alt": "or AP Precalculus"
+    },
+    {
+      "row": "math",
+      "grade": 12,
+      "track": "standard",
+      "course": "Precalculus Honors",
+      "alt": "or Statistics and Probability Honors, Data Science Honors, or AP Statistics",
+      "note": "Math is required every year, so plan a 12th-grade course even if you finished four credits early."
+    },
+    {
+      "row": "math",
+      "grade": 12,
+      "track": "accelerated",
+      "course": "AP Calculus AB",
+      "alt": "or AP Statistics"
+    },
+    {
+      "row": "math",
+      "grade": 12,
+      "track": "standard",
+      "lens": "psychology",
+      "course": "AP Statistics",
+      "note": "Instead of Precalculus, or alongside it. Needs Algebra II."
+    },
+    {
+      "row": "math",
+      "grade": 12,
+      "track": "accelerated",
+      "lens": "psychology",
+      "course": "AP Statistics",
+      "note": "Alongside AP Calculus or in place of it. It also fits in 11th grade next to Precalculus."
+    },
+
+    {
+      "row": "science",
+      "grade": 9,
+      "track": "standard",
+      "course": "Earth/Space Science",
+      "alt": "or Earth/Space Science Advanced (G/T)"
+    },
+    {
+      "row": "science",
+      "grade": 9,
+      "track": "accelerated",
+      "course": "Biology Advanced (G/T)",
+      "note": "Biology is required. The state Life Science test counts for 20% of the grade."
+    },
+    {
+      "row": "science",
+      "grade": 10,
+      "track": "standard",
+      "course": "Biology",
+      "alt": "or Biology Advanced (G/T)",
+      "note": "Biology is required. The state Life Science test counts for 20% of the grade."
+    },
+    {
+      "row": "science",
+      "grade": 10,
+      "track": "accelerated",
+      "course": "Chemistry Advanced (G/T)",
+      "note": "Counts as your Earth/space science credit."
+    },
+    {
+      "row": "science",
+      "grade": 11,
+      "track": "standard",
+      "course": "Chemistry Honors + Physics Honors",
+      "alt": "or Integrated Physical Science",
+      "note": "The two semester courses together make one physical-science credit."
+    },
+    {
+      "row": "science",
+      "grade": 11,
+      "track": "accelerated",
+      "course": "AP Physics 1",
+      "note": "Needs Geometry first and Algebra II before or alongside it."
+    },
+    {
+      "row": "science",
+      "grade": 12,
+      "track": "standard",
+      "course": "Science elective or AP science",
+      "alt": "e.g. AP Biology, AP Environmental Science, Anatomy and Physiology"
+    },
+    {
+      "row": "science",
+      "grade": 12,
+      "track": "accelerated",
+      "course": "AP Biology, AP Chemistry or AP Environmental Science"
+    },
+    {
+      "row": "science",
+      "grade": 12,
+      "lens": "psychology",
+      "course": "AP Biology or Anatomy and Physiology",
+      "note": "Biology and brain science make a strong base for psychology."
+    },
+
+    {
+      "row": "social-studies",
+      "grade": 9,
+      "track": "standard",
+      "course": "U.S. History Honors",
+      "alt": "or U.S. History"
+    },
+    {
+      "row": "social-studies",
+      "grade": 9,
+      "track": "accelerated",
+      "course": "U.S. History Advanced (G/T)",
+      "alt": "or AP U.S. History"
+    },
+    {
+      "row": "social-studies",
+      "grade": 10,
+      "track": "standard",
+      "course": "American Government Honors",
+      "alt": "or American Government",
+      "note": "The state Government test is given in this course. It also covers financial literacy."
+    },
+    {
+      "row": "social-studies",
+      "grade": 10,
+      "track": "accelerated",
+      "course": "AP U.S. Government and Politics",
+      "note": "Take the AP exam or the state Government test."
+    },
+    {
+      "row": "social-studies",
+      "grade": 11,
+      "track": "standard",
+      "course": "Modern World History Honors",
+      "alt": "or Modern World History"
+    },
+    {
+      "row": "social-studies",
+      "grade": 11,
+      "track": "accelerated",
+      "course": "AP World History: Modern"
+    },
+    {
+      "row": "social-studies",
+      "grade": 12,
+      "track": "standard",
+      "course": "Social studies elective",
+      "alt": "e.g. AP Psychology, AP Macroeconomics, Psychology, Sociology"
+    },
+    {
+      "row": "social-studies",
+      "grade": 12,
+      "track": "accelerated",
+      "course": "AP social studies elective",
+      "alt": "e.g. AP Psychology, AP Macro/Microeconomics, AP European History"
+    },
+    {
+      "row": "social-studies",
+      "grade": 11,
+      "lens": "psychology",
+      "course": "AP Psychology",
+      "note": "An elective on top of the three required credits. Open in 11th or 12th grade."
+    },
+
+    {
+      "row": "world-language",
+      "grade": 9,
+      "course": "Spanish I",
+      "alt": "or level I of another language",
+      "note": "If you took Spanish I or II in middle school, start at the next level."
+    },
+    {
+      "row": "world-language",
+      "grade": 10,
+      "course": "Spanish II",
+      "alt": "Honors available",
+      "note": "Two years of the same language meets the Maryland requirement."
+    },
+    { "row": "world-language", "grade": 11, "course": "Spanish III", "alt": "Honors available" },
+    {
+      "row": "world-language",
+      "grade": 12,
+      "course": "Spanish IV Honors",
+      "alt": "or AP Spanish Language and Culture if you're a level ahead"
+    },
+
+    {
+      "row": "arts",
+      "grade": 9,
+      "course": "Theatre Arts I",
+      "alt": "or any fine-arts course: music, dance, visual or media art",
+      "note": "One fine-arts credit is required to graduate."
+    },
+    {
+      "row": "arts",
+      "grade": 10,
+      "lens": "drama",
+      "course": "Theatre Company Advanced (G/T)",
+      "alt": "or Musical Theatre Company Advanced (G/T)",
+      "note": "Repeatable. Join the after-school main-stage shows too."
+    },
+    {
+      "row": "arts",
+      "grade": 11,
+      "lens": "drama",
+      "course": "Theatre Company or Musical Theatre Company Advanced (G/T)",
+      "note": "The Advanced level adds leadership roles and a digital portfolio, which helps with auditions."
+    },
+    {
+      "row": "arts",
+      "grade": 12,
+      "lens": "drama",
+      "course": "Theatre Seminar Advanced (G/T)",
+      "note": "Four arts credits, three in theatre, plus a capstone earns the district's Comprehensive Arts Pathway recognition."
+    },
+
+    {
+      "row": "other",
+      "grade": 9,
+      "status": "required",
+      "course": "Lifetime Fitness + Health I",
+      "note": "One semester each. Both must be passed before 12th grade."
+    },
+    {
+      "row": "other",
+      "grade": 10,
+      "status": "required",
+      "course": "Technology credit",
+      "alt": "AP Computer Science Principles, Exploring Computer Science Honors, Foundations of Technology, or Introduction to Engineering Design Advanced",
+      "note": "Any year works. Skip it if you earned the credit in middle school."
+    },
+    {
+      "row": "other",
+      "grade": 11,
+      "status": "required",
+      "course": "Health II",
+      "alt": "or in 12th grade",
+      "note": "One semester."
+    },
+
+    {
+      "row": "electives",
+      "grade": 9,
+      "track": "accelerated",
+      "status": "optional",
+      "course": "AP Human Geography",
+      "note": "A common first AP class in 9th grade."
+    },
+    {
+      "row": "electives",
+      "grade": 10,
+      "lens": "drama",
+      "course": "Speech Communication",
+      "note": "Public speaking practice for auditions and interviews."
+    },
+    {
+      "row": "electives",
+      "grade": 11,
+      "lens": "drama",
+      "course": "Technical Theatre",
+      "note": "One semester of set, lighting, sound and costume work."
+    },
+    {
+      "row": "electives",
+      "grade": 12,
+      "lens": "drama",
+      "course": "Concert Choir or Vocal Ensemble",
+      "note": "Helps with singing auditions for musical theatre programs."
+    },
+    {
+      "row": "electives",
+      "grade": 12,
+      "lens": "psychology",
+      "course": "Sociology or Psychology",
+      "alt": "semester courses",
+      "note": "Fits next to AP Psychology if you want more social science."
+    }
+  ]
+}

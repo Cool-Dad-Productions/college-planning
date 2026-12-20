@@ -22,6 +22,7 @@ describe('url state', () => {
     expect(parseState('', '', all, lenses)).toEqual({
       colleges: null,
       lenses: [],
+      track: null,
       route: { name: 'requirements' },
     });
   });
@@ -31,6 +32,7 @@ describe('url state', () => {
     expect(s).toEqual({
       colleges: ['a', 'c'],
       lenses: ['drama', 'psychology'],
+      track: null,
       route: { name: 'timeline' },
     });
     expect(serializeState(s, all)).toBe('?c=a,c&lens=drama,psychology#/timeline');
@@ -45,9 +47,21 @@ describe('url state', () => {
   });
 
   it('keeps an empty selection distinct from all', () => {
-    const url = serializeState({ colleges: [], lenses: [], route: { name: 'requirements' } }, all);
+    const url = serializeState(
+      { colleges: [], lenses: [], track: null, route: { name: 'requirements' } },
+      all,
+    );
     expect(url).toBe('?c=#/requirements');
     expect(parseState('?c=', '', all, lenses).colleges).toEqual([]);
+  });
+
+  it('keeps a non-default course-plan track and drops unknown or default ones', () => {
+    const tracks = ['standard', 'accelerated'];
+    const s = parseState('?track=accelerated', '#/timeline', all, lenses, tracks);
+    expect(s.track).toBe('accelerated');
+    expect(serializeState(s, all)).toBe('?track=accelerated#/timeline');
+    expect(parseState('?track=standard', '', all, lenses, tracks).track).toBeNull();
+    expect(parseState('?track=bogus', '', all, lenses, tracks).track).toBeNull();
   });
 });
 

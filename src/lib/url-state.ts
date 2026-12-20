@@ -5,6 +5,7 @@
  *
  * - c:    selected college ids (absent = all colleges)
  * - lens: selected lens ids (absent = General). More than one = compare.
+ * - track: course-plan track on the Timeline (absent = the first track)
  * - hash: route — #/requirements (default), #/timeline, #/about, #/college/<id>
  */
 export type Route =
@@ -17,6 +18,8 @@ export interface AppState {
   /** null = all colleges */
   colleges: string[] | null;
   lenses: string[];
+  /** Course-plan track id. null = the default (first) track. */
+  track: string | null;
   route: Route;
 }
 
@@ -46,11 +49,14 @@ export function parseState(
   hash: string,
   knownColleges: string[],
   knownLenses: string[],
+  knownTracks: string[] = [],
 ): AppState {
   const p = new URLSearchParams(search);
   const c = p.has('c') ? list(p.get('c')).filter((id) => knownColleges.includes(id)) : null;
   const lenses = list(p.get('lens')).filter((id) => knownLenses.includes(id));
-  return { colleges: c, lenses: [...new Set(lenses)], route: parseRoute(hash) };
+  const t = p.get('track');
+  const track = t && knownTracks.includes(t) && t !== knownTracks[0] ? t : null;
+  return { colleges: c, lenses: [...new Set(lenses)], track, route: parseRoute(hash) };
 }
 
 export function serializeState(state: AppState, allColleges: string[]): string {
@@ -61,6 +67,7 @@ export function serializeState(state: AppState, allColleges: string[]): string {
       allColleges.every((id) => state.colleges!.includes(id)));
   if (!all) p.set('c', state.colleges!.join(','));
   if (state.lenses.length) p.set('lens', state.lenses.join(','));
+  if (state.track) p.set('track', state.track);
   const qs = p.toString().replace(/%2C/g, ',');
   return `${qs ? `?${qs}` : ''}${routeHash(state.route)}`;
 }
