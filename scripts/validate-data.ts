@@ -205,6 +205,36 @@ try {
   fail('data/school/catalog.json', '', (e as Error).message);
 }
 
+// --- course plan ---
+try {
+  const file = 'data/school/course-plan.json';
+  const validatePlan = ajv.compile(read('schema/course-plan.schema.json') as object);
+  const plan = read('school/course-plan.json') as {
+    tracks: { id: string }[];
+    rows: { id: string; subject?: string }[];
+    entries: { row: string; track?: string; lens?: string }[];
+  };
+  if (!validatePlan(plan)) schemaErrors(file, validatePlan);
+  else {
+    const trackIds = new Set(plan.tracks.map((t) => t.id));
+    const rowIds = new Set(plan.rows.map((r) => r.id));
+    plan.rows.forEach((r, i) => {
+      if (r.subject && !courseKeys.has(r.subject))
+        fail(file, `/rows/${i}/subject`, `unknown subject "${r.subject}"`);
+    });
+    plan.entries.forEach((e, i) => {
+      if (!rowIds.has(e.row)) fail(file, `/entries/${i}/row`, `unknown row "${e.row}"`);
+      if (e.track && !trackIds.has(e.track))
+        fail(file, `/entries/${i}/track`, `unknown track "${e.track}"`);
+      if (e.lens && !lensIds.includes(e.lens))
+        fail(file, `/entries/${i}/lens`, `unknown lens "${e.lens}"`);
+    });
+    checkDates(file, plan);
+  }
+} catch (e) {
+  fail('data/school/course-plan.json', '', (e as Error).message);
+}
+
 if (errors.length) {
   console.error(
     `✗ Data validation failed (${errors.length} problem${errors.length > 1 ? 's' : ''}):\n`,
@@ -213,5 +243,5 @@ if (errors.length) {
   process.exit(1);
 }
 console.log(
-  `✓ Data valid: ${collegeCount} colleges, ${lensIds.length} lenses, baseline and catalog.`,
+  `✓ Data valid: ${collegeCount} colleges, ${lensIds.length} lenses, baseline, catalog and course plan.`,
 );

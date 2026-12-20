@@ -96,6 +96,7 @@ The **Maryland graduation requirements** act as a baseline "college" that is alw
    - Consider AP Psychology and Statistics.
    - Record prescreen videos in the fall of 12th grade.
    - Application deadlines.
+   - **Recommended courses by year:** a subject × grade grid from her high school's catalog (`data/school/course-plan.json`). It has an "Algebra I in 9th / in 8th" track toggle, adds courses for the selected major lenses, and badges each year as Required, Recommended (naming the colleges that recommend it) or Optional for the selected colleges.
 8. **Data freshness flag.** Any fact checked more than 12 months ago is marked "may be out of date".
 9. **M3 polish.** Responsive layouts for phone, tablet, and desktop. Light and dark themes from one M3 scheme. Accessible contrast. A print-friendly layout.
 
@@ -267,6 +268,7 @@ The site and repo are public, so:
 - [x] Catalog course-sequence suggestions under each subject row
 - [x] College detail page with sources and last-checked dates
 - [x] 9th–12th grade timeline
+- [x] Recommended courses by year on the Timeline tab, with a track toggle and lens courses
 - [x] Phone card layout and print stylesheet
 - [x] Data-freshness flags
 
@@ -336,5 +338,6 @@ The site and repo are public, so:
 | 2026-12-20 | Primary seed changed from teal `#00838F` to pink `#D63A92`; tertiary purple unchanged. Favicon and `theme-color` follow the new primary `#8d4769`. |
 | 2026-12-20 | `@material/web` has no stable segmented button, top app bar or data table, so these are small custom Lit components on M3 tokens. Added `npm run privacy`, a CI check that fails if her school or district name appears anywhere in the repo (it matches hashed terms, so the names never appear in the repo). |
 | 2026-12-20 | The repo moved from `colestrode` to the **`Cool-Dad-Productions`** organization. The DNS `CNAME` target is now `cool-dad-productions.github.io`. v1 merged and deployed to Pages. |
+| 2026-12-20 | **Added recommended courses by year** to the Timeline tab. The plan lives in `data/school/course-plan.json` and is schema-validated in CI. Two tracks, "Algebra I in 9th" and "Algebra I in 8th", are stored in the URL as `track`. This is a fixed recommendation, not the Phase 2 planner: she can't pick her own courses yet. |
 
 **Approved by:** Cole **Date:** 2026-12-20

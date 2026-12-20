@@ -6,6 +6,7 @@ import type {
   Baseline,
   Catalog,
   College,
+  CoursePlan,
   Lens,
   RequirementKeys,
   TimelineItem,
@@ -16,6 +17,7 @@ import majorsJson from '../data/majors.json';
 import baselineJson from '../data/baseline/maryland-grad-reqs.json';
 import catalogJson from '../data/school/catalog.json';
 import timelineJson from '../data/timeline.json';
+import coursePlanJson from '../data/school/course-plan.json';
 
 const modules = import.meta.glob<College>(
   ['../data/colleges/*.json', '!../data/colleges/_*.json'],
@@ -36,3 +38,4 @@ export const lenses = (majorsJson as { lenses: Lens[] }).lenses;
 export const baseline = baselineJson as Baseline;
 export const catalog = catalogJson as Catalog;
 export const timeline = (timelineJson as { items: TimelineItem[] }).items;
+export const coursePlan = coursePlanJson as CoursePlan;
