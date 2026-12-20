@@ -241,10 +241,11 @@ The site and repo are public, so:
 ## 11. Milestones and task checklist
 
 ### M0: Setup
-- [x] Make `colestrode/college-planning` public *(already public on 2026-12-20)*
-- [ ] Enable Pages with the "GitHub Actions" source
-- [ ] **You:** add a DNS `CNAME` record `college` → `colestrode.github.io` at the `cooldad.computer` DNS provider
-- [ ] Set the custom domain in Pages, add `public/CNAME`, enforce HTTPS, and verify the domain in GitHub settings (recommended, to prevent takeover)
+- [x] Make `Cool-Dad-Productions/college-planning` public *(already public on 2026-12-20)*
+- [x] Enable Pages with the "GitHub Actions" source
+- [ ] **You:** add a DNS `CNAME` record `college` → `cool-dad-productions.github.io` at the `cooldad.computer` DNS provider
+- [x] Set the custom domain in Pages and add `public/CNAME`
+- [ ] Enforce HTTPS and verify the domain in GitHub settings (recommended, to prevent takeover). Both need the DNS record first.
 - [x] Scaffold Vite + TypeScript + Lit + `@material/web`, plus ESLint and Prettier
 - [x] Generate the M3 theme (teal/purple seed) and wire up light and dark modes
 - [x] CI workflow: validate → typecheck → test → build → deploy
@@ -333,5 +334,6 @@ The site and repo are public, so:
 | 2026-12-20 | **Maryland math is changing.** State policy replaces Algebra I → Geometry → Algebra II with Integrated Algebra 1 and 2 plus pathway courses; districts may start in 2027-28 and must by 2028-29. COMAR has not been rewritten yet. Her district's 2027-28 catalog still lists the old sequence. Re-check in the 2027 refresh. |
 | 2026-12-20 | M3 theme generated with `@material/material-color-utilities` (the library behind Material Theme Builder): primary seed `#00838F` (teal), tertiary `#7E57C2` (purple). `scripts/generate-theme.ts` regenerates it. |
 | 2026-12-20 | `@material/web` has no stable segmented button, top app bar or data table, so these are small custom Lit components on M3 tokens. Added `npm run privacy`, a CI check that fails if her school or district name appears anywhere in the repo (it matches hashed terms, so the names never appear in the repo). |
+| 2026-12-20 | The repo moved from `colestrode` to the **`Cool-Dad-Productions`** organization. The DNS `CNAME` target is now `cool-dad-productions.github.io`. v1 merged and deployed to Pages. |
 
 **Approved by:** Cole **Date:** 2026-12-20
