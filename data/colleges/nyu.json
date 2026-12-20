@@ -1,0 +1,149 @@
+{
+  "$schema": "../schema/college.schema.json",
+  "id": "nyu",
+  "name": "New York University",
+  "shortName": "NYU",
+  "tier": "stretch",
+  "location": { "city": "New York", "state": "NY" },
+  "type": "private",
+  "website": "https://www.nyu.edu/admissions/undergraduate-admissions.html",
+  "note": "At NYU you apply to one school inside the university. Drama is in the Tisch School of the Arts and needs an artistic review (audition). Psychology is in the College of Arts and Science.",
+  "profile": {
+    "admitRate": 0.091,
+    "dataYear": "2025-2026 Common Data Set (students who started fall 2025)",
+    "gpaMid50": null,
+    "avgGpa": 3.81,
+    "satMid50": [1480, 1550],
+    "actMid50": [34, 35],
+    "top10Pct": null,
+    "note": "10,340 admitted out of 114,125 applicants (about 9 in 100). Only 27% of new students sent SAT scores and 10% sent ACT scores. Class rank and a GPA middle range are not published.",
+    "source": "https://www.nyu.edu/content/dam/nyu/institutionalResearch/documents/cds-2025-2026/CDS%202025-2026%20FINAL(including%20G%20July_2026).pdf",
+    "checked": "2026-12-20"
+  },
+  "coursework": [
+    {
+      "key": "english",
+      "requiredYears": null,
+      "recommendedYears": 4,
+      "note": "NYU recommends 4 years of English with lots of writing. Tisch says the same.",
+      "source": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants/high-secondary-school-preparation.html",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "math",
+      "requiredYears": null,
+      "recommendedYears": 4,
+      "note": "NYU recommends 3 to 4 years of math. It does not name exact courses for Arts and Science or Tisch. The Common Data Set lists 3 years as 'required' and 4 as recommended; the admissions page calls them recommendations, so we follow it.",
+      "source": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants/high-secondary-school-preparation.html",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "science",
+      "requiredYears": null,
+      "recommendedYears": 4,
+      "labYears": 3,
+      "note": "NYU recommends 3 to 4 years of lab science. The Common Data Set lists 3 lab years as 'required' and 4 as recommended.",
+      "source": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants/high-secondary-school-preparation.html",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "social-studies",
+      "requiredYears": null,
+      "recommendedYears": 4,
+      "note": "NYU recommends 3 to 4 years of history or social studies.",
+      "source": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants/high-secondary-school-preparation.html",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "world-language",
+      "requiredYears": null,
+      "recommendedYears": 4,
+      "note": "NYU recommends 3 to 4 years of a foreign language. Tisch's own page says 2 to 3 years. NYU says you won't be hurt if your school didn't offer a course.",
+      "source": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants/high-secondary-school-preparation.html",
+      "checked": "2026-12-20"
+    }
+  ],
+  "testing": {
+    "policy": "optional",
+    "apIbNote": "If you send scores, NYU lets you send only one type of test. NYU superscores the SAT and ACT across test dates.",
+    "note": "NYU says it will stay test-optional through the 2027-2028 application year. You apply in fall 2030, so check again. Tisch programs that need an audition or portfolio (like Drama) don't need test scores at all. NYU's Common Data Set marks SAT/ACT as 'recommended' for fall 2027.",
+    "source": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/standardized-tests.html",
+    "checked": "2026-12-20"
+  },
+  "application": {
+    "platforms": ["Common App"],
+    "supplementalEssays": 0,
+    "teacherRecs": 0,
+    "counselorRec": false,
+    "interview": "none",
+    "demonstratedInterest": "considered",
+    "note": "NYU's extra essay is optional: a short essay (about 250 words) about being a 'bridge builder' who helps people with different views work together. There is no 'Why NYU' essay this year. NYU needs 1 recommendation letter, which can come from a teacher, counselor, coach or boss. The Common Data Set says interviews are not considered and your interest in NYU is 'considered'.",
+    "source": "https://meet.nyu.edu/advice/application-tips/inside-the-2026-2027-common-application-for-nyu/",
+    "checked": "2026-12-20"
+  },
+  "majors": {
+    "drama": {
+      "program": "Drama (BFA in Theatre)",
+      "school": "Tisch School of the Arts",
+      "degree": "BFA",
+      "audition": "required",
+      "prescreen": true,
+      "portfolio": "none",
+      "admission": "separate-school",
+      "differsFromGeneral": true,
+      "recommendedCourses": [
+        { "subject": "arts", "course": "Theatre (every year if you can)" },
+        { "subject": "english", "course": "Honors/AP English (lots of writing)" }
+      ],
+      "note": "Two steps: the Common App (pick Tisch and Drama), then an artistic review. For Early Decision you do a live review: two contrasting modern monologues from published plays, each under 90 seconds, plus a talk with a teacher. Bring an acting résumé; no headshot needed. For Regular Decision, acting and musical theatre students first send a 2-minute video (a 1-minute monologue and an answer to a question). Only some are invited to the live review, so that video works like a prescreen. Reviews are in New York, in Chicago (Regular Decision), or online. Test scores are not required for Drama.",
+      "source": "https://tisch.nyu.edu/drama/admissions/how-to-apply/artistic-review-guidelines/acting",
+      "checked": "2026-12-20"
+    },
+    "psychology": {
+      "program": "Psychology",
+      "school": "College of Arts and Science",
+      "degree": "BA",
+      "audition": "none",
+      "prescreen": false,
+      "portfolio": "none",
+      "admission": "declare-later",
+      "differsFromGeneral": false,
+      "recommendedCourses": [
+        { "subject": "math", "course": "AP Statistics" },
+        { "subject": "social-studies", "course": "AP Psychology" },
+        { "subject": "science", "course": "Biology (Honors/AP if you can)" }
+      ],
+      "note": "Apply to the College of Arts and Science. You declare the major after you earn a C or better in Intro to Psychology. A 4 or 5 on AP Psychology counts as Intro to Psychology, and a 4 or 5 on AP Statistics counts as the major's statistics class.",
+      "source": "https://bulletins.nyu.edu/undergraduate/arts-science/programs/psychology-ba/",
+      "checked": "2026-12-20"
+    }
+  },
+  "deadlines": {
+    "items": [
+      { "round": "ED", "typical": "Nov 1", "note": "Early Decision I. Binding: you must go if you get in. Decision about Dec 15." },
+      { "round": "ED2", "typical": "Jan 1", "note": "Early Decision II. Also binding. Decision about Feb 15." },
+      { "round": "RD", "typical": "Jan 5", "note": "Regular Decision. Decisions by about Apr 1." },
+      {
+        "round": "Audition",
+        "typical": "Nov 9",
+        "lens": "drama",
+        "note": "Last day to book your Drama artistic review for Early Decision I. Tisch suggests sending the Common App by Oct 15 to get more dates."
+      },
+      {
+        "round": "Audition",
+        "typical": "Jan 11",
+        "lens": "drama",
+        "note": "Last day to book your Drama artistic review for Early Decision II."
+      },
+      {
+        "round": "Prescreen",
+        "typical": "Jan 18",
+        "lens": "drama",
+        "note": "Regular Decision acting and musical theatre: send the 2-minute Phase 1 video. If invited, you book a live review after that."
+      }
+    ],
+    "note": "Dates are for students starting fall 2027 and shift a little each year. The Common Data Set lists the same Nov 1, Jan 1 and Jan 5 dates.",
+    "source": "https://tisch.nyu.edu/drama/admissions/how-to-apply/deadlines",
+    "checked": "2026-12-20"
+  }
+}

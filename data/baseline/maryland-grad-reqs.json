@@ -1,0 +1,113 @@
+{
+  "$schema": "../schema/baseline.schema.json",
+  "id": "md-baseline",
+  "name": "Maryland high-school graduation",
+  "shortName": "MD grad",
+  "source": "https://regs.maryland.gov/us/md/exec/comar/13A.03.02.03",
+  "checked": "2026-12-20",
+  "totalCredits": 22,
+  "note": "These are the COMAR 13A.03.02.03 requirements for students who entered 9th grade in 2021-22 or later, so they cover the class entering 9th grade in fall 2027 (class of 2031). Local school systems may add requirements of their own. Change on the way: MSDE's PreK-12 Mathematics Policy (adopted March 2025, revised August 2026) replaces the Algebra I, Geometry, Algebra II sequence with Integrated Algebra 1 and Integrated Algebra 2 followed by 'pathway' courses. Schools must use Integrated Algebra 1 for every student taking algebra for the first time by the 2028-29 school year (they may start in 2027-28), and Integrated Algebra 2 follows from 2028-29. The policy says the COMAR math requirement 'shall be updated', but as of the checked date COMAR still names Algebra I and Geometry. The 2027 cohort sits in the transition. A student who took Algebra I in middle school continues on Algebra I, Geometry, Algebra II; a student starting algebra in 2027-28 or later may land in the integrated courses. Two 2026 bills did not pass: HB 943/SB 592 (a financial-literacy graduation requirement starting with the class of 2030) and HB 1438 (State Board review of graduation requirements every five years).",
+  "coursework": [
+    {
+      "key": "english",
+      "requiredYears": 4,
+      "note": "4 credits covering literary and informational text, writing, speaking and listening, and language. One credit must align with the state English assessment, which is given in English 10.",
+      "source": "https://regs.maryland.gov/us/md/exec/comar/13A.03.02.03",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "math",
+      "requiredYears": 4,
+      "courses": ["Algebra I", "Geometry"],
+      "note": "4 credits: 1 in algebra aligned with the state algebra assessment (or 1+ credits in later courses that have Algebra I as a prerequisite), 1 in geometry, and the rest in higher courses. Students must also be enrolled in a math course in every year of high school, up to 4 years. High-school math taken in middle school earns credit but does not remove the every-year rule, so a student who took Algebra I in 8th grade still takes math all four years. Pending change: the state math policy will rewrite this as 4 credits over 4 years, 2 of them Integrated Algebra 1 and 2 and 2 in approved pathway courses that require Integrated Algebra (see the top-level note).",
+      "source": "https://regs.maryland.gov/us/md/exec/comar/13A.03.02.03",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "science",
+      "requiredYears": 3,
+      "labYears": 3,
+      "note": "3 credits, each with a lab component and taught through the science and engineering practices: 1 life science aligned with the state Life Science assessment (in practice Biology), 1 physical science (chemistry, physics or integrated physical science), and 1 Earth/space science or a course that integrates Earth/space topics.",
+      "source": "https://regs.maryland.gov/us/md/exec/comar/13A.03.02.03",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "social-studies",
+      "requiredYears": 3,
+      "courses": ["U.S. History", "World History", "Local, State and National Government"],
+      "note": "1 credit each in U.S. history, world history, and local, State and national government. The government credit aligns with the state Government assessment.",
+      "source": "https://regs.maryland.gov/us/md/exec/comar/13A.03.02.03",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "world-language",
+      "requiredYears": 2,
+      "sameLanguage": true,
+      "note": "This is one of two options. A student must earn either 2 credits in the same world language (American Sign Language counts) or complete a State-approved career and technical education (CTE) program. A CTE completer does not need a language for the diploma, but most four-year colleges expect one. For students who entered 9th grade before 2021-22, a third option was 2 credits of advanced technology education. That option is gone for the 2027 cohort.",
+      "source": "https://regs.maryland.gov/us/md/exec/comar/13A.03.02.03",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "arts",
+      "requiredYears": 1,
+      "note": "1 credit in dance, media arts, music, theatre or visual art, or a combination.",
+      "source": "https://regs.maryland.gov/us/md/exec/comar/13A.03.02.03",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "physical-education",
+      "requiredYears": 0.5,
+      "note": "0.5 credit.",
+      "source": "https://regs.maryland.gov/us/md/exec/comar/13A.03.02.03",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "health",
+      "requiredYears": 1,
+      "note": "1 credit. This rose from 0.5 for students entering 9th grade in 2021-22 or later.",
+      "source": "https://regs.maryland.gov/us/md/exec/comar/13A.03.02.03",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "technology-education",
+      "requiredYears": 1,
+      "note": "1 credit in computer science, engineering or technology education, covering either computers and algorithmic processes or the use of tools and skills to solve practical problems.",
+      "source": "https://regs.maryland.gov/us/md/exec/comar/13A.03.02.03",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "financial-literacy",
+      "requiredYears": null,
+      "note": "The state sets no financial-literacy credit requirement. COMAR 13A.04.06 requires each local school system to provide a personal financial literacy program in the elementary, middle and high school years, and some districts make it a local graduation requirement. A 2026 bill (HB 943/SB 592) would have required a personal financial literacy course starting with the class of 2030. It did not pass.",
+      "source": "https://regs.maryland.gov/us/md/exec/comar/13A.04.06.01",
+      "checked": "2026-12-20"
+    }
+  ],
+  "other": [
+    {
+      "label": "State end-of-course assessments",
+      "detail": "Students must take (not pass) the state end-of-course assessments in Algebra I, English 10, Life Science (Biology) and Government. Each is given while the student is in the aligned course. For students who entered 9th grade in 2023-24 or later, the science and government assessments count for 20% of the final course grade. Approved alternatives exist, such as the matching AP exam. MSDE is phasing in a new test system called MSTAR in place of MCAP. The high-school English 10, Life Science and Government tests move over during 2027-28, and a statewide Integrated Algebra assessment begins in 2028-29.",
+      "source": "https://regs.maryland.gov/us/md/exec/comar/13A.03.02.06"
+    },
+    {
+      "label": "Student service learning",
+      "detail": "75 hours of student service, including preparation, action and reflection, or a locally designed program approved by the State Superintendent. Local systems may let students start the hours in middle school.",
+      "source": "https://regs.maryland.gov/us/md/exec/comar/13A.03.02.05"
+    },
+    {
+      "label": "Environmental literacy",
+      "detail": "All students complete a locally designed high-school environmental literacy program (COMAR 13A.04.17) approved by the State Superintendent. It is usually built into required courses.",
+      "source": "https://regs.maryland.gov/us/md/exec/comar/13A.03.02.03"
+    },
+    {
+      "label": "College and Career Readiness (Blueprint for Maryland's Future)",
+      "detail": "This is not a diploma requirement. The Blueprint aims for every student to meet the state College and Career Readiness (CCR) standard by the end of 10th grade, and no later than graduation. Meeting it opens the 'post-CCR pathways' (AP, IB, dual enrollment, CTE), often at no cost to the student. The current standard is either a high-school GPA of 3.0 or higher plus a C or better in Algebra I (or a proficient Algebra I test score), or proficient scores on both the English 10 and Algebra I tests. In 2025 the State Board added more options, such as AP exam scores, dual-enrollment grades, SAT/ACT benchmarks and CTE credentials. Under the state math policy, the math part of the standard will be revised for the class of 2030-31, which is students in grade 9 or below in 2027-28.",
+      "source": "https://msde.maryland.gov/stateboard/Documents/EduTransformCommittee/2025/College-and-Career-Readiness-Standard-Policy-A.pdf"
+    },
+    {
+      "label": "Pending math sequence change",
+      "detail": "Under the MSDE PreK-12 Mathematics Policy (revised August 2026), schools move from Algebra I, Geometry, Algebra II to Integrated Algebra 1 and Integrated Algebra 2 followed by pathway courses in quantitative reasoning, data analytics, statistics or the algebraic foundations of calculus. Integrated Algebra 1 is required for all first-time algebra students by 2028-29, and Integrated Algebra 2 starts in 2028-29. Every course beyond them must follow state frameworks by 2029-30. The COMAR math requirement is to be updated to match.",
+      "source": "https://msde.maryland.gov/about/Documents/DCAA/Math/Math-Policy-Version-Adopted-August-26-A.pdf"
+    }
+  ]
+}

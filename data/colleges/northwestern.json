@@ -1,0 +1,149 @@
+{
+  "$schema": "../schema/college.schema.json",
+  "id": "northwestern",
+  "name": "Northwestern University",
+  "shortName": "Northwestern",
+  "tier": "stretch",
+  "location": { "city": "Evanston", "state": "IL" },
+  "type": "private",
+  "website": "https://admissions.northwestern.edu/",
+  "note": "You apply to one of Northwestern's six undergraduate schools. Theatre is in the School of Communication. Psychology is in Weinberg College of Arts and Sciences.",
+  "profile": {
+    "admitRate": 0.075,
+    "dataYear": "2025-2026 Common Data Set (students who started fall 2025)",
+    "gpaMid50": null,
+    "avgGpa": null,
+    "satMid50": [1520, 1560],
+    "actMid50": [34, 35],
+    "top10Pct": null,
+    "note": "3,933 admitted out of 52,676 applicants (about 7 or 8 in 100). Early Decision admitted 1,212 of 5,939 applicants. 48% of new students sent SAT scores and 25% sent ACT scores. Northwestern does not publish GPA or class-rank numbers.",
+    "source": "https://www.enrollment.northwestern.edu/data/2025-2026.pdf",
+    "checked": "2026-12-20"
+  },
+  "coursework": [
+    {
+      "key": "english",
+      "requiredYears": 4,
+      "recommendedYears": null,
+      "note": "At least 16 full-year academic courses in total; most applicants have more.",
+      "source": "https://admissions.northwestern.edu/faqs/high-school-courses/",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "math",
+      "requiredYears": 3,
+      "recommendedYears": null,
+      "note": "No specific math courses are named for Communication or Weinberg. The Common Data Set lists these same numbers as 'recommended', but the admissions page calls them required, so we follow it.",
+      "source": "https://admissions.northwestern.edu/faqs/high-school-courses/",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "science",
+      "requiredYears": 2,
+      "recommendedYears": null,
+      "labYears": 2,
+      "source": "https://admissions.northwestern.edu/faqs/high-school-courses/",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "social-studies",
+      "requiredYears": 2,
+      "recommendedYears": null,
+      "note": "At least 2 years of history or social science. The Common Data Set lists 2 years of social studies and 2 of history.",
+      "source": "https://admissions.northwestern.edu/faqs/high-school-courses/",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "world-language",
+      "requiredYears": 2,
+      "recommendedYears": null,
+      "sameLanguage": true,
+      "source": "https://admissions.northwestern.edu/faqs/high-school-courses/",
+      "checked": "2026-12-20"
+    },
+    {
+      "key": "academic-electives",
+      "requiredYears": 1,
+      "recommendedYears": 3,
+      "note": "1 to 3 more years in the subjects above. Northwestern also notices honors and AP classes and how hard your schedule is.",
+      "source": "https://admissions.northwestern.edu/faqs/high-school-courses/",
+      "checked": "2026-12-20"
+    }
+  ],
+  "testing": {
+    "policy": "optional",
+    "apIbNote": "AP and IB scores are optional extra information you can self-report. Northwestern superscores the SAT and does not need the ACT science section.",
+    "note": "Still test-optional for students starting fall 2027, and the Common Data Set says the same. No change has been announced for later years, but check again before you apply in 2030. If you get in using test scores, you must send official scores before you enroll.",
+    "source": "https://admissions.northwestern.edu/faqs/standardized-testing-policy/",
+    "checked": "2026-12-20"
+  },
+  "application": {
+    "platforms": ["Common App", "Coalition with Scoir", "QuestBridge"],
+    "supplementalEssays": 2,
+    "teacherRecs": 1,
+    "counselorRec": true,
+    "interview": "none",
+    "demonstratedInterest": "considered",
+    "note": "Northwestern no longer requires the Common App personal essay. Instead you write a required answer (300 words or fewer) about how your background will shape how you take part at Northwestern, plus 1 or 2 short answers (under 200 words each) picked from 5 prompts. That's 2 or 3 pieces of writing. There are no alumni interviews; an optional recorded 'Glimpse' video is offered. The teacher letter should come from a core subject in 11th or 12th grade.",
+    "source": "https://admissions.northwestern.edu/apply/requirements.html",
+    "checked": "2026-12-20"
+  },
+  "majors": {
+    "drama": {
+      "program": "Theatre",
+      "school": "School of Communication",
+      "degree": "BS/BA in Communication",
+      "audition": "none",
+      "prescreen": false,
+      "portfolio": "optional",
+      "admission": "direct",
+      "differsFromGeneral": false,
+      "recommendedCourses": [
+        { "subject": "arts", "course": "Theatre (every year if you can)" },
+        { "subject": "english", "course": "Honors/AP English (reading plays, analysis)" }
+      ],
+      "note": "Pick the School of Communication and the Theatre major on your application. No audition is needed. The only extra is an optional Music Theatre portfolio (videos: a short personal statement and two contrasting songs) if you want the Music Theatre Certificate; auditions for that certificate happen in sophomore year. In 2022 Northwestern said Theatre takes about 100 first-years a year and it is hard to switch in later, so apply to it from the start. Theatre majors earn a BS or BA in Communication.",
+      "source": "https://communication.northwestern.edu/about/admission/faqs.html",
+      "checked": "2026-12-20"
+    },
+    "psychology": {
+      "program": "Psychology",
+      "school": "Weinberg College of Arts and Sciences",
+      "degree": "BA",
+      "audition": "none",
+      "prescreen": false,
+      "portfolio": "none",
+      "admission": "declare-later",
+      "differsFromGeneral": false,
+      "recommendedCourses": [
+        { "subject": "math", "course": "AP Statistics" },
+        { "subject": "math", "course": "Calculus" },
+        { "subject": "science", "course": "Biology (Honors/AP if you can)" }
+      ],
+      "note": "Apply to Weinberg; you can even apply undecided and pick a major by the end of sophomore year. The major needs a statistics class and two college math or advanced statistics classes, so strong math helps. AP science credit can count toward the major's related courses.",
+      "source": "https://catalogs.northwestern.edu/undergraduate/arts-sciences/psychology/psychology-major/",
+      "checked": "2026-12-20"
+    }
+  },
+  "deadlines": {
+    "items": [
+      { "round": "ED", "typical": "Nov 1", "note": "Early Decision. Binding: you must go if you get in. Decision in mid-December." },
+      { "round": "RD", "typical": "Jan 4", "note": "Regular Decision. Decision at the end of March. The Common Data Set lists Jan 1, so the date moves a little each year." },
+      {
+        "round": "Arts supplement",
+        "typical": "Nov 1",
+        "lens": "drama",
+        "note": "Optional Music Theatre portfolio for Early Decision applicants."
+      },
+      {
+        "round": "Arts supplement",
+        "typical": "Jan 2",
+        "lens": "drama",
+        "note": "Optional Music Theatre portfolio for Regular Decision applicants."
+      }
+    ],
+    "note": "Dates are for students starting fall 2027. Northwestern has no Early Decision II or Early Action. QuestBridge applicants have an Oct 1 deadline.",
+    "source": "https://admissions.northwestern.edu/apply/application-deadlines.html",
+    "checked": "2026-12-20"
+  }
+}

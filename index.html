@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>College Entrance Planner</title>
+    <meta
+      name="description"
+      content="Which high-school courses, tests and application pieces a set of colleges expect, with a keep-all-doors-open summary."
+    />
+    <meta name="theme-color" content="#006972" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400;8..144,500&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0..1,0&icon_names=add,alt_route,arrow_back,brightness_auto,check,check_circle,checklist,dark_mode,deselect,edit_note,event,expand_more,groups,info,light_mode,link,menu_book,print,psychology,quiz,school,select_all,star,theater_comedy,timeline,warning&display=block"
+    />
+    <script>
+      // Apply the saved theme before first paint to avoid a flash.
+      try {
+        const t = localStorage.getItem('cep-theme');
+        if (t === 'light' || t === 'dark') document.documentElement.classList.add(t);
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <cep-app></cep-app>
+    <noscript>This planner needs JavaScript turned on.</noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

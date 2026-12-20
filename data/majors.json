@@ -1,0 +1,37 @@
+{
+  "$comment": "Major lens definitions. To add a lens, add an entry here and a matching majors.<id> block to every college file.",
+  "lenses": [
+    {
+      "id": "drama",
+      "label": "Drama",
+      "icon": "theater_comedy",
+      "summary": "Theatre and acting programs. Some are BFA conservatory programs that need an audition or prescreen video; others are BA programs you can declare after you arrive.",
+      "recommendedCourses": [
+        { "subject": "arts", "course": "Theatre (every year if you can)" },
+        { "subject": "english", "course": "Honors/AP English (reading plays, analysis)" }
+      ],
+      "milestones": [
+        { "grade": 9, "text": "Join the school theatre program and keep doing theatre every year." },
+        { "grade": 10, "text": "Start an audition and portfolio file: résumé, headshot, list of roles, monologues you like." },
+        { "grade": 11, "text": "Take summer theatre intensives if you can. Build a list of contrasting monologues." },
+        { "grade": 12, "text": "Fall: record prescreen videos and book audition dates for BFA programs." }
+      ]
+    },
+    {
+      "id": "psychology",
+      "label": "Psychology",
+      "icon": "psychology",
+      "summary": "Psychology is usually in the arts & sciences college and open to declare after you arrive, but some public universities limit enrollment. Statistics, biology and strong math help.",
+      "recommendedCourses": [
+        { "subject": "math", "course": "AP Statistics" },
+        { "subject": "science", "course": "Biology (Honors/AP if you can)" },
+        { "subject": "social-studies", "course": "AP Psychology" }
+      ],
+      "milestones": [
+        { "grade": 10, "text": "Plan math so you can fit AP Statistics in 11th or 12th grade." },
+        { "grade": 11, "text": "Consider AP Psychology." },
+        { "grade": 12, "text": "Take AP Statistics if you haven't already." }
+      ]
+    }
+  ]
+}

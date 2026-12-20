@@ -1,0 +1,38 @@
+name: Yearly data refresh reminder
+
+on:
+  schedule:
+    # June 1 every year, 14:00 UTC
+    - cron: '0 14 1 6 *'
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Open refresh issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          YEAR=$(date -u +%Y)
+          TITLE="Yearly data refresh ($YEAR)"
+          if gh issue list --repo "$REPO" --state all --search "\"$TITLE\" in:title" --json number --jq 'length' | grep -qv '^0$'; then
+            echo "Issue already exists"; exit 0
+          fi
+          gh issue create --repo "$REPO" --title "$TITLE" --body "$(cat <<'BODY'
+          Time to re-check every college for the coming application cycle (see docs/PLAN.md §9).
+
+          - [ ] Each file in `data/colleges/`: coursework, testing policy, profile (new Common Data Set), application, both major lenses, deadlines
+          - [ ] Update every `checked` date you verify
+          - [ ] `data/baseline/maryland-grad-reqs.json` (COMAR / MSDE changes, including the Integrated Algebra math transition)
+          - [ ] `data/school/catalog.json` from the new district catalog (keep it labeled "Her high school")
+          - [ ] Revisit safety / target / stretch tiers
+          - [ ] `npm run ci` passes
+
+          Tip: ask Claude "Refresh the College Entrance Planner data for this year."
+          BODY
+          )"

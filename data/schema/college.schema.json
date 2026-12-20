@@ -1,0 +1,273 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://college.cooldad.computer/schema/college.schema.json",
+  "title": "College",
+  "description": "One college for the College Entrance Planner. Every fact group carries a source URL and the date it was checked.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "shortName",
+    "tier",
+    "location",
+    "type",
+    "website",
+    "profile",
+    "coursework",
+    "testing",
+    "application",
+    "majors",
+    "deadlines"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$",
+      "description": "Must match the file name without .json"
+    },
+    "name": { "type": "string", "minLength": 3 },
+    "shortName": { "type": "string", "minLength": 2, "maxLength": 16 },
+    "tier": { "enum": ["safety", "target", "stretch"] },
+    "location": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["city", "state"],
+      "properties": {
+        "city": { "type": "string" },
+        "state": { "type": "string", "pattern": "^[A-Z]{2}$" }
+      }
+    },
+    "type": { "enum": ["public", "private"] },
+    "website": { "type": "string", "format": "uri" },
+    "note": { "type": "string" },
+
+    "profile": {
+      "allOf": [{ "$ref": "#/definitions/provenance" }],
+      "type": "object",
+      "required": ["admitRate"],
+      "properties": {
+        "source": true,
+        "checked": true,
+        "note": true,
+        "admitRate": { "type": "number", "minimum": 0, "maximum": 1 },
+        "dataYear": {
+          "type": "string",
+          "description": "Admission cycle the numbers describe, e.g. 2024-2025 CDS"
+        },
+        "gpaMid50": { "$ref": "#/definitions/rangeOrNull" },
+        "avgGpa": { "type": ["number", "null"], "minimum": 0, "maximum": 5 },
+        "satMid50": { "$ref": "#/definitions/rangeOrNull" },
+        "actMid50": { "$ref": "#/definitions/rangeOrNull" },
+        "top10Pct": { "type": ["number", "null"], "minimum": 0, "maximum": 1 }
+      },
+      "additionalProperties": false
+    },
+
+    "coursework": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/definitions/courseworkEntry" }
+    },
+
+    "testing": {
+      "allOf": [{ "$ref": "#/definitions/provenance" }],
+      "type": "object",
+      "required": ["policy"],
+      "properties": {
+        "source": true,
+        "checked": true,
+        "note": true,
+        "policy": {
+          "enum": ["required", "flexible", "optional", "blind"],
+          "description": "required: SAT/ACT required. flexible: some test required (AP/IB may substitute). optional: test-optional. blind: scores not considered."
+        },
+        "apIbNote": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+
+    "application": {
+      "allOf": [{ "$ref": "#/definitions/provenance" }],
+      "type": "object",
+      "required": ["platforms", "supplementalEssays", "teacherRecs", "counselorRec", "interview", "demonstratedInterest"],
+      "properties": {
+        "source": true,
+        "checked": true,
+        "note": true,
+        "platforms": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string" }
+        },
+        "supplementalEssays": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Number of college-specific essays or short answers beyond the main personal essay"
+        },
+        "teacherRecs": { "type": "integer", "minimum": 0 },
+        "counselorRec": { "type": "boolean" },
+        "interview": { "enum": ["none", "optional", "recommended", "required"] },
+        "demonstratedInterest": {
+          "enum": ["very-important", "important", "considered", "not-considered"],
+          "description": "From Common Data Set C7"
+        }
+      },
+      "additionalProperties": false
+    },
+
+    "majors": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": { "$ref": "#/definitions/majorBlock" }
+    },
+
+    "deadlines": {
+      "allOf": [{ "$ref": "#/definitions/provenance" }],
+      "type": "object",
+      "required": ["items"],
+      "properties": {
+        "source": true,
+        "checked": true,
+        "note": true,
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["round", "typical"],
+            "properties": {
+              "round": {
+                "type": "string",
+                "description": "ED, ED2, EA, REA, Priority, RD, Rolling, Audition, Prescreen, …"
+              },
+              "typical": {
+                "type": "string",
+                "description": "Typical date, e.g. 'Nov 1'. Dates shift each year."
+              },
+              "lens": {
+                "type": "string",
+                "description": "Major lens id if this deadline only applies to that major"
+              },
+              "note": { "type": "string" }
+            }
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+
+  "definitions": {
+    "isoDate": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "provenance": {
+      "type": "object",
+      "required": ["source", "checked"],
+      "properties": {
+        "source": { "type": "string", "format": "uri" },
+        "checked": { "$ref": "#/definitions/isoDate" },
+        "note": { "type": "string" }
+      }
+    },
+    "rangeOrNull": {
+      "oneOf": [
+        {
+          "type": "array",
+          "items": { "type": "number" },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        { "type": "null" }
+      ]
+    },
+    "courseworkEntry": {
+      "allOf": [{ "$ref": "#/definitions/provenance" }],
+      "type": "object",
+      "required": ["key"],
+      "properties": {
+        "source": true,
+        "checked": true,
+        "note": true,
+        "key": { "type": "string", "pattern": "^[a-z-]+$" },
+        "requiredYears": {
+          "type": ["number", "null"],
+          "minimum": 0,
+          "description": "Minimum years required. null if not required."
+        },
+        "recommendedYears": {
+          "type": ["number", "null"],
+          "minimum": 0,
+          "description": "Years recommended (if more than required). null if none stated."
+        },
+        "labYears": {
+          "type": ["number", "null"],
+          "minimum": 0,
+          "description": "Science only: how many of the years must be lab sciences."
+        },
+        "sameLanguage": {
+          "type": "boolean",
+          "description": "World language only: years must be in one language."
+        },
+        "courses": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Specific courses required, e.g. Algebra II. For math use the names in requirement-keys.json's sequence."
+        },
+        "recommendedCourses": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Specific courses recommended but not required."
+        }
+      },
+      "additionalProperties": false
+    },
+    "majorBlock": {
+      "allOf": [{ "$ref": "#/definitions/provenance" }],
+      "type": "object",
+      "required": ["program", "school", "degree", "audition", "portfolio", "admission"],
+      "properties": {
+        "source": true,
+        "checked": true,
+        "note": true,
+        "program": { "type": "string", "description": "Program name, e.g. 'Drama (Acting)'" },
+        "school": { "type": "string", "description": "School or college within the university" },
+        "degree": { "type": "string", "description": "BFA, BA, BS, BA/BS, …" },
+        "audition": {
+          "enum": ["required", "optional", "none"],
+          "description": "Audition, prescreen or artistic review"
+        },
+        "prescreen": {
+          "type": "boolean",
+          "description": "A recorded prescreen is needed before a live audition"
+        },
+        "portfolio": { "enum": ["required", "optional", "none"] },
+        "admission": {
+          "enum": ["direct", "declare-later", "limited-enrollment", "separate-school"],
+          "description": "direct: admitted straight into the major. declare-later: open major declared after enrolling. limited-enrollment: competitive internal gate. separate-school: apply to a separate school within the university with its own review."
+        },
+        "differsFromGeneral": {
+          "type": "boolean",
+          "description": "true if this path changes how you apply compared with general admission"
+        },
+        "recommendedCourses": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["subject", "course"],
+            "properties": {
+              "subject": { "type": "string" },
+              "course": { "type": "string" }
+            }
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}
