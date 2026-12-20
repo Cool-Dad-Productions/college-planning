@@ -291,23 +291,23 @@
     {
       "row": "world-language",
       "grade": 9,
-      "course": "Spanish I",
+      "course": "French I",
       "alt": "or level I of another language",
-      "note": "If you took Spanish I or II in middle school, start at the next level."
+      "note": "Not every language runs at every school, so check that French is offered at yours."
     },
     {
       "row": "world-language",
       "grade": 10,
-      "course": "Spanish II",
+      "course": "French II",
       "alt": "Honors available",
       "note": "Two years of the same language meets the Maryland requirement."
     },
-    { "row": "world-language", "grade": 11, "course": "Spanish III", "alt": "Honors available" },
+    { "row": "world-language", "grade": 11, "course": "French III", "alt": "Honors available" },
     {
       "row": "world-language",
       "grade": 12,
-      "course": "Spanish IV Honors",
-      "alt": "or AP Spanish Language and Culture if you're a level ahead"
+      "course": "French IV Honors",
+      "alt": "or AP French Language and Culture (level V) if you're a level ahead"
     },
 
     {
