@@ -8,6 +8,9 @@ Adding a college takes one JSON file. No code changes are needed.
    `data/colleges/ithaca.json`. The file name (without `.json`) must match the `id` field.
 2. Fill it in. The schema in `data/schema/college.schema.json` documents every field. In short:
    - `tier`: `safety`, `target` or `stretch`.
+   - `whyChosen` (optional): a sentence or two on why the college is on the list, written for
+     the student. It shows as a tooltip on the college's chip and on its detail page. Leave it
+     out if the reason isn't known.
    - `coursework`: one entry per subject. Keys must come from `data/requirement-keys.json`.
      Use `requiredYears` for what the college requires and `recommendedYears` for what it
      recommends. Math course names must match the math sequence in `requirement-keys.json`

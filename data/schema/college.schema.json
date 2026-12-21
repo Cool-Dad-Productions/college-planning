@@ -42,6 +42,11 @@
     "type": { "enum": ["public", "private"] },
     "website": { "type": "string", "format": "uri" },
     "note": { "type": "string" },
+    "whyChosen": {
+      "type": "string",
+      "minLength": 10,
+      "description": "Why this college is on the list. Shown as a tooltip on its chip and on its detail page. Leave it out if the reason isn't known."
+    },
 
     "profile": {
       "allOf": [{ "$ref": "#/definitions/provenance" }],
