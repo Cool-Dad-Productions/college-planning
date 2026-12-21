@@ -98,6 +98,10 @@ export class CepCollegeDetail extends LitElement {
         font: var(--cep-body-small);
         color: var(--md-sys-color-on-surface-variant);
       }
+      .why {
+        max-width: 72ch;
+        margin: 12px 0 0;
+      }
       .note {
         margin-top: 8px;
         font: var(--cep-body-small);
@@ -152,6 +156,7 @@ export class CepCollegeDetail extends LitElement {
           <span class="chip">Admit rate ${pct(c.profile.admitRate)}</span>
           <a class="chip" href=${c.website} target="_blank" rel="noopener">Admissions site</a>
         </div>
+        ${c.whyChosen ? html`<p class="body-medium why"><strong>Why it's on the list:</strong> ${c.whyChosen}</p>` : nothing}
         ${c.note ? html`<p class="note">${c.note}</p>` : nothing}
       </header>
 

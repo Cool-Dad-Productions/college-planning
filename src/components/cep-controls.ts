@@ -21,6 +21,7 @@ export class CepControls extends LitElement {
     lenses: { attribute: false },
     selectedLenses: { attribute: false },
     compare: { state: true },
+    tip: { state: true },
   };
 
   colleges: College[] = [];
@@ -28,6 +29,8 @@ export class CepControls extends LitElement {
   lenses: Lens[] = [];
   selectedLenses: string[] = [];
   compare = false;
+  /** The "why it's on the list" tooltip currently shown, if any. Fixed-position, in viewport px. */
+  tip: { id: string; name: string; text: string; x: number; y: number } | null = null;
 
   static styles = [
     shared,
@@ -115,6 +118,29 @@ export class CepControls extends LitElement {
       .lens-summary {
         max-width: 72ch;
       }
+      /* M3 rich tooltip: one shared element, placed under the hovered or focused chip.
+         The chips stay direct children of md-chip-set so its arrow-key navigation keeps working. */
+      .tooltip {
+        position: fixed;
+        z-index: 10;
+        box-sizing: border-box;
+        max-width: min(312px, calc(100vw - 16px));
+        padding: 12px 16px;
+        border-radius: var(--md-sys-shape-corner-medium);
+        background: var(--md-sys-color-surface-container);
+        color: var(--md-sys-color-on-surface-variant);
+        box-shadow:
+          0 1px 2px rgb(0 0 0 / 0.3),
+          0 2px 6px 2px rgb(0 0 0 / 0.15);
+        font: var(--cep-body-medium);
+        pointer-events: none;
+      }
+      .tooltip strong {
+        display: block;
+        margin-bottom: 4px;
+        font: var(--cep-title-small);
+        color: var(--md-sys-color-on-surface);
+      }
       @media (max-width: 600px) {
         .segmented button {
           padding: 0 12px;
@@ -188,6 +214,34 @@ export class CepControls extends LitElement {
     }
   }
 
+  private showTip(e: Event, c: College): void {
+    if (!c.whyChosen) return;
+    const r = (e.currentTarget as HTMLElement).getBoundingClientRect();
+    const width = Math.min(312, window.innerWidth - 16);
+    const x = Math.max(8, Math.min(r.left, window.innerWidth - width - 8));
+    this.tip = { id: c.id, name: c.name, text: c.whyChosen, x, y: r.bottom + 4 };
+  }
+
+  private readonly hideTip = (): void => {
+    this.tip = null;
+  };
+
+  private readonly onKeydown = (e: KeyboardEvent): void => {
+    if (e.key === 'Escape' && this.tip) this.hideTip();
+  };
+
+  connectedCallback(): void {
+    super.connectedCallback();
+    window.addEventListener('keydown', this.onKeydown);
+    window.addEventListener('scroll', this.hideTip, { passive: true, capture: true });
+  }
+
+  disconnectedCallback(): void {
+    super.disconnectedCallback();
+    window.removeEventListener('keydown', this.onKeydown);
+    window.removeEventListener('scroll', this.hideTip, { capture: true });
+  }
+
   willUpdate(): void {
     if (this.selectedLenses.length > 1) this.compare = true;
   }
@@ -225,10 +279,14 @@ export class CepControls extends LitElement {
                   (c) =>
                     html`<md-filter-chip
                       label=${c.shortName}
-                      title=${c.name}
+                      title=${c.whyChosen ? nothing : c.name}
                       data-college=${c.id}
                       ?selected=${this.selected.includes(c.id)}
                       @click=${() => this.toggleCollege(c.id, !this.selected.includes(c.id))}
+                      @mouseenter=${(e: Event) => this.showTip(e, c)}
+                      @mouseleave=${this.hideTip}
+                      @focusin=${(e: Event) => this.showTip(e, c)}
+                      @focusout=${this.hideTip}
                     ></md-filter-chip>`,
                 )}
               </md-chip-set>
@@ -282,6 +340,17 @@ export class CepControls extends LitElement {
         lensObjs.length
           ? html`<div class="lens-summary body-medium muted">
               ${lensObjs.map((l) => html`<p><strong>${l.label}:</strong> ${l.summary}</p>`)}
+            </div>`
+          : nothing
+      }
+      ${
+        this.tip
+          ? html`<div
+              class="tooltip"
+              role="tooltip"
+              style=${`left:${this.tip.x}px;top:${this.tip.y}px`}
+            >
+              <strong>${this.tip.name}</strong>${this.tip.text}
             </div>`
           : nothing
       }

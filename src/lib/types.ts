@@ -60,6 +60,8 @@ export interface College {
   type: 'public' | 'private';
   website: string;
   note?: string;
+  /** Why this college is on the list, if known. Shown as a chip tooltip. */
+  whyChosen?: string;
   profile: Provenance & {
     admitRate: number;
     dataYear?: string;
